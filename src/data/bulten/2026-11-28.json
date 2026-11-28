@@ -1,14 +1,42 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-27T22:46:28.943Z",
+  "generatedAt": "2026-11-28T13:09:45.251Z",
   "weather": {
     "code": 3,
-    "max": 19,
-    "min": 9,
-    "rain": 3,
-    "wind": 9
+    "max": 18,
+    "min": 8,
+    "rain": 0,
+    "wind": 8
   },
   "izbb": [
+    {
+      "title": "Körfez’den 66 bin kamyon dip çamuru çıkarıldı",
+      "date": "2026-11-28",
+      "summary": "İzmir Büyükşehir Belediyesi’nin “Temiz Körfez” hedefiyle sürdürdüğü dip tarama çalışmalarında 1 milyon 655 bin ton dip çamuru deniz tabanından çıkarıldı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/korfez-den-66-bin-kamyon--dip-camuru-cikarildi/59910/156",
+      "id": 59910
+    },
+    {
+      "title": "Bir mutfaktan fazlası: Kadınların dayanışma adresi",
+      "date": "2026-11-28",
+      "summary": "İzmir Büyükşehir Belediyesi’nin Çiğli Evka-2 Mahallesi’nde hayata geçirdiği Mahalle Mutfağı projesi, kadınları aynı sofrada buluşturuyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/bir-mutfaktan-fazlasi-kadinlarin-dayanisma-adresi/59905/156",
+      "id": 59905
+    },
+    {
+      "title": "Elektrikli araç yangınlarına karşı feribotlarda yangın battaniyesi önlemi",
+      "date": "2026-11-28",
+      "summary": "İZDENİZ, arabalı feribotlarda yaşanabilecek elektrikli, hibrit ve fosil yakıtlı araç yangınlarının yayılmasını önlemek amacıyla 10 araç yangın battaniyesini hizmete aldı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/elektrikli-arac-yanginlarina-karsi-feribotlarda-yangin-battaniyesi-onlemi/59904/156",
+      "id": 59904
+    },
+    {
+      "title": "AASSM’den 18. yıla özel sanat dolu aralık programı",
+      "date": "2026-11-28",
+      "summary": "İzmir Büyükşehir Belediyesi Ahmed Adnan Saygun Sanat Merkezi (AASSM), 18. kuruluş yılını ve yeni yılı aralık ayı boyunca düzenlenecek konser, gösteri ve sergilerle kutlayacak.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/aassm-den-18-yila-ozel-sanat-dolu-aralik-programi/59903/156",
+      "id": 59903
+    },
     {
       "title": "Minik eller geleceğe fidan dikti",
       "date": "2026-11-27",
@@ -68,6 +96,22 @@
   ],
   "eshot": [
     {
+      "title": "Çankaya durağının geçici olarak hizmet dışı kalması",
+      "lines": [
+        "470",
+        "680",
+        "681",
+        "691",
+        "811",
+        "910",
+        "940",
+        "950"
+      ],
+      "start": "2026-11-28",
+      "end": "2026-12-31",
+      "isNew": true
+    },
+    {
       "title": "Bornova, yıldırım beyazıt caddesi izmirgaz a.ş. altyapı çalışması",
       "lines": [
         "54",
@@ -124,6 +168,15 @@
       ],
       "start": "2026-11-27",
       "end": "2026-12-07",
+      "isNew": true
+    },
+    {
+      "title": "774 No.lu hattın geçici güzergah değişikliği",
+      "lines": [
+        "774"
+      ],
+      "start": "2026-11-27",
+      "end": "2026-12-01",
       "isNew": true
     },
     {
@@ -537,7 +590,7 @@
       "start": "2026-11-28T16:00:00+03:00",
       "venue": "Tarihi Asansör",
       "image": "/images/etkinlikler/otomatik/33118b1e-63be83f1.webp",
-      "free": false
+      "free": true
     },
     {
       "title": "Yenilmez",
