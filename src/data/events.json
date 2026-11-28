@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T12:36:24.297Z",
+  "fetchedAt": "2026-11-28T11:55:35.078Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -1799,7 +1799,7 @@
       "category": "Konser",
       "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
       "ageLimit": null,
-      "admission": null,
+      "admission": "free",
       "image": "/images/etkinlikler/otomatik/33118b1e-63be83f1.webp",
       "summary": [
         "İzmir’in unutulmaz değeri Dario Moreno’yu, kendi adını taşıyan sokağın hemen yanı başındaki Tarihi Asansör’de şarkılarıyla anıyoruz. İzmir Büyükşehir Belediyesi’nin düzenlediği bu özel etkinlikte, İnanç Menekşe eşsiz yorumuyla sahne alacak. Körfez manzarası eşliğinde nostalji ve müzik dolu bir akşamüstü geçirmek isteyen tüm hemşehrilerimiz davetlidir."
@@ -2118,7 +2118,7 @@
       "category": "Tiyatro",
       "organizer": "Şehir Tiyatroları Şube Müdürlüğü",
       "ageLimit": null,
-      "admission": null,
+      "admission": "paid",
       "image": "/images/etkinlikler/otomatik/7f67784a-8d08283e.webp",
       "summary": [
         "Turgut Özakman’ın kaleminden çıkan, Türk tiyatrosunun en seçkin müzikal oyunlarından biri olan \"Bir Şehnaz Oyun\", izleyiciyi 1914 yılının İstanbul’una, payitahtın son demlerine davet ediyor. Bir yanda pavyon şarkıcısı Şehnaz ile Dahililiye Nezaretinden saf delikanlı Müştak’ın imkansız aşkı, diğer yanda ise I. Dünya Savaşı’nın eşiğinde dönen güç oyunları... Kurulan dağılan ittifaklar ile gider Alamanı gelir İngilizi, arada kalan bocalayan hep ahali !",
@@ -2148,7 +2148,17 @@
         {
           "start": "2026-12-10T20:00:00+03:00",
           "end": "2026-12-10T22:00:00+03:00",
-          "venue": null
+          "venue": "İzBBŞT İsmet İnönü Sahnesi"
+        },
+        {
+          "start": "2026-12-11T20:00:00+03:00",
+          "end": "2026-12-11T22:00:00+03:00",
+          "venue": "İzBBŞT İsmet İnönü Sahnesi"
+        },
+        {
+          "start": "2026-12-12T20:00:00+03:00",
+          "end": "2026-12-12T22:00:00+03:00",
+          "venue": "İzBBŞT İsmet İnönü Sahnesi"
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/bir-sehnaz-oyun-ordu-buyuksehir-belediyesi-karadeniz-tiyatrosu/7f67784a-771f-42d2-9fa9-6bb301396d8d",
