@@ -1,14 +1,70 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T21:47:46.391Z",
+  "generatedAt": "2026-11-29T13:28:54.846Z",
   "weather": {
     "code": 3,
     "max": 18,
     "min": 9,
-    "rain": 3,
-    "wind": 23
+    "rain": 0,
+    "wind": 22
   },
   "izbb": [
+    {
+      "title": "Genç virtüözler AASSM’de İzmirlileri büyüledi",
+      "date": "2026-11-29",
+      "summary": "Uluslararası klasik müzik dünyasının ödüllü üç genç sanatçısı Veriko Tchumburidze, Dorukhan Doruk ve Can Çakmur, Trio Vecando ile Ahmed Adnan Saygun Sanat Merkezi’nde (AASSM) sahne aldı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/genc-virtuozler-aassm-de-izmirlileri-buyuledi/59915/156",
+      "id": 59915
+    },
+    {
+      "title": "Beş orkestra grubu, tek sahnede müzik şöleni",
+      "date": "2026-11-29",
+      "summary": "İzmir Büyükşehir Belediyesi İzmir Oda Orkestrası, Alman şef ve besteci Oscar Jockel yönetiminde AASSM’de sahne aldı. Rönesans’tan çağdaş müziğe uzanan konserde, beş ayrı orkestra grubunun farklı noktalardan seslendirdiği eserler dinleyicilere özgün bir müzik deneyimi yaşattı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/bes-orkestra-grubu-tek-sahnede-muzik-soleni/59914/156",
+      "id": 59914
+    },
+    {
+      "title": "İzmir’in öncelikleri yurttaşların oylarıyla belirlendi",
+      "date": "2026-11-29",
+      "summary": "İzmir Büyükşehir Belediyesi’nin yurttaşların kent yönetimine katılımını güçlendirmek amacıyla hayata geçirdiği İzmir Yurttaş Meclisleri’nde belirlenen 35 öneri, iki gün süren İl Yurttaş Meclisi Buluşması’nda değerlendirilerek oylandı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-in-oncelikleri-yurttaslarin-oylariyla-belirlendi/59913/156",
+      "id": 59913
+    },
+    {
+      "title": "Aralık'tan Temmuz 2027’ye kadar her ay bir ada",
+      "date": "2026-11-29",
+      "summary": "İzmir Büyükşehir Belediyesi’nin Örnekköy Kentsel Dönüşüm Projesi’nde üç etapta anahtar teslimi heyecanı başlıyor. Aralık 2026'dan Temmuz 2027’ye kadar her ay bir ada olmak üzere toplam 1.603 konut ve iş yeri hak sahiplerine teslim edilecek.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/araliktan-temmuz-2027-ye-kadar-her-ay-bir-ada/59912/156",
+      "id": 59912
+    },
+    {
+      "title": "TTI İzmir 20. kez kapılarını açıyor",
+      "date": "2026-11-29",
+      "summary": "Bu yıl 20. kez düzenlenecek TTI İzmir - Uluslararası Turizm Ticaret Fuar ve Kongresi, Türkiye’nin ve dünyanın farklı ülkelerinden turizm profesyonellerini 2 - 4 Aralık tarihleri arasında Fuar İzmir’de bir araya getirecek.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/tti-izmir-20-kez-kapilarini-aciyor/59911/156",
+      "id": 59911
+    },
+    {
+      "title": "İzmir’in yaşayan mirasına Büyükşehir’den vefa",
+      "date": "2026-11-29",
+      "summary": "İzmir Büyükşehir Belediyesi’nin bu yıl 22’ncisini düzenlediği Tarihe Saygı Yerel Koruma Ödülleri, ömrünü mesleğine adayan ve geçmişin izlerini geleceğe taşıyan ustaların hikâyelerini gün yüzüne çıkardı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-in-yasayan-mirasina-buyuksehir-den-vefa/59909/156",
+      "id": 59909
+    },
+    {
+      "title": "Dört gün içinde yeni bir yola kavuştular",
+      "date": "2026-11-29",
+      "summary": "Karşıyaka ile Çiğli arasında beş mahalleye ulaşım sağlayan 6794 Sokak, İzmir Büyükşehir Belediyesi ekiplerince dört gün süren çalışmayla yenilendi. Karşıyaka Ordu Bulvarı ve Çiğli Evka 5’te asfalt çalışmaları sürüyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/dort-gun-icinde-yeni-bir-yola-kavustular/59908/156",
+      "id": 59908
+    },
+    {
+      "title": "Toprağa dokundular, geleceği keşfettiler",
+      "date": "2026-11-29",
+      "summary": "İzmir Büyükşehir Belediyesi’nin iklim ve sürdürülebilirlik eğitimleri kapsamında İzmir Tarımı Geliştirme Merkezi’nde (İZTAM) buluşan 20 çocuk, toprağın ve tohumun yaşam için önemini uygulamalı etkinliklerle öğrendi.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/topraga-dokundular-gelecegi-kesfettiler/59906/156",
+      "id": 59906
+    },
     {
       "title": "Körfez’den 66 bin kamyon dip çamuru çıkarıldı",
       "date": "2026-11-28",
