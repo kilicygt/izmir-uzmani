@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T12:04:24.222Z",
+  "fetchedAt": "2026-11-30T13:52:40.967Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -1931,7 +1931,7 @@
         {
           "start": "2026-11-30T20:00:00+03:00",
           "end": "2026-11-30T21:30:00+03:00",
-          "venue": "Aziz Vukolos Kilisesi Kültür Merkezi"
+          "venue": "Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)"
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aziz-vukolosta-akustik-gunler/37b50ce1-e2b9-43fe-9991-3be7fea1e2c6",
@@ -2029,6 +2029,101 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "ec3c3924-c156-4dde-b7c1-53da88fbbf4f",
+      "slug": "tiyatrodan-sinemaya-mektuptan-romana-hayatin-ve-sanatin-buyuk-ustasi-n-ec3c39",
+      "title": "''Tiyatrodan sinemaya, mektuptan romana...'' Hayatın ve sanatın büyük ustası: NAZIM HİKMET",
+      "category": "Toplantı / Panel ",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/ec3c3924-25ae6868.webp",
+      "summary": [
+        "3 Aralık 2026",
+        "SAAT: 19.00",
+        "YER : Atlas Pavyonu"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-03T19:00:00+03:00",
+          "end": "2026-12-03T21:00:00+03:00",
+          "venue": "Atlas Pavyonu"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/tiyatrodan-sinemaya-mektuptan-romana-hayatn-ve-sanatn-buyuk-ustas-nazim-hikmet/ec3c3924-c156-4dde-b7c1-53da88fbbf4f",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "362050f4-9028-47f9-84c4-03bc0caf1e71",
+      "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-caz-muganisi-362050",
+      "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Caz Muganisi - The Jazz Singer",
+      "category": "Sinema",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/362050f4-f950b533.webp",
+      "summary": [
+        "03 Aralık 2026, Perşembe",
+        "Caz Muganisi / The Jazz Singer",
+        "Saat: 19.30",
+        "Yer: Elhamra Sahnesi"
+      ],
+      "body": [
+        "Caz Muganisi",
+        "The Jazz Singer",
+        "Yönetmen: Alan Crosland",
+        "Senaryo: Alfred A. Cohn",
+        "Uyarlandığı Eser: The Jazz Singer - Samson Raphaelson",
+        "Oyuncular: Al Jolson, May McAvoy, Warner Oland",
+        "Müzik: Louis Silvers",
+        "Yapım: 1927 ~ ABD",
+        "Tür: Dram, Romantik, Müzikal",
+        "Süre: 88 dk.",
+        "Dil: İngilizce; Türkçe altyazılı",
+        "1929 Akademi Ödülleri - Onur Ödülü - Sinema endüstrisinde devrim yaratan, sesli filmlerin öncüsü (Warner Bros)",
+        "Konu: The Jazz Singer, ailesinin dinî geleneklerini sürdürmek yerine caz şarkıcısı olmayı hayal eden Jakie Rabinowitz’in hikâyesini konu alıyor. Babasının karşı çıkmasına rağmen müzik tutkusunun peşinden giden Jakie, ailesinden uzaklaşarak Jack Robin adıyla sahne kariyerine adım atar. Yıllar sonra Broadway’de başarıya ulaşma fırsatı yakalayan genç adam, kariyeri ile ailesine ve geçmişine duyduğu bağlılık arasında zorlu bir seçim yapmak zorunda kalır. Gelenek ile modern yaşam arasındaki çatışmayı aile bağları, kimlik arayışı ve bireysel özgürlük temaları üzerinden ele alan film, Al Jolson’ın başrol performansıyla dikkat çekiyor. Senkronize müzik ve konuşmalı sahneleriyle sinema tarihinin ilk sesli filmi olan The Jazz Singer, İzmir’de ilk defa Elhamra Sineması’nda gösterilmiştir.",
+        "*Yasal düzenlemeler uyarınca film gösterimlerimiz, aksi belirtilmediği sürece 18+ uygulamasına tabidir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-03T19:30:00+03:00",
+          "end": "2026-12-03T22:00:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-caz-muganisi-the-jazz-singer/362050f4-9028-47f9-84c4-03bc0caf1e71",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "725f5367-6c88-40fd-9434-7131cba65eac",
+      "slug": "3-uluslararasi-seramigin-genc-izleri-seramik-yarismasi-sergisi-725f53",
+      "title": "3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması Sergisi",
+      "category": "Sergi",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/725f5367-1f848952.webp",
+      "summary": [
+        "4-28 Aralık 2026",
+        "YER: Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu ve Batı Galeri",
+        "SAAT: 15.00"
+      ],
+      "body": [
+        "Ebru İlbeyci Alkan ve Muhammet Emir Taşdemir tarafından Seramik sanatının genç üreticilerini desteklemek, özgün sanatsal yaklaşımlarını görünür kılmak ve seramik sanatının gelişimine katkı sunmak amacıyla düzenlenen, Mehmet Tüzüm Kızılcan mentörlüğünde 3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması ve Sergisi, bu yıl üçüncü kez sanatseverlerle buluşuyor. Her yıl açık çağrı yöntemiyle gerçekleştirilen yarışma; Türkiye’nin farklı şehirlerinden ve dünyanın farklı ülkelerinden seramik alanında üretim yapan genç katılımcıları bir araya getirerek sanatsal paylaşım, etkileşim ve görünürlük için ortak bir platform oluşturmayı hedefliyor.",
+        "Seçici kurul tarafından yapılan değerlendirme sonucunda sergilenmeye değer bulunan yapıtlar, farklı teknik, biçim, malzeme ve düşünsel yaklaşımları bir araya getirerek günümüz seramik sanatının genç üreticiler aracılığıyla gelişen yönlerini ortaya koymaktadır. “Seramiğin Genç İzleri” yalnızca bir yarışma ve sergi olmanın ötesinde; genç üreticilerin sanat ortamında kendilerine yer bulmalarını, farklı kuşaklar ve kültürler arasında sanatsal etkileşimin güçlenmesini ve seramik sanatının geleceğine yönelik yeni üretimlerin desteklenmesini amaçlayan sürdürülebilir bir kültür-sanat platformudur.",
+        "İzmir’in kültür ve sanat yaşamına katkı sunan bu buluşma aracılığıyla, genç katılımcıların üretimlerinin daha geniş kitlelerle paylaşılması ve seramik sanatının ulusal ve uluslararası düzeyde görünürlüğünün artırılması hedeflenmektedir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-04T15:00:00+03:00",
+          "end": "2026-12-28T15:00:00+03:00",
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu ve Batı Galeri"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/3-uluslararas-seramigin-genc-izleri-seramik-yarsmas-sergisi/725f5367-6c88-40fd-9434-7131cba65eac",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "f4e43878-fc61-4087-8146-3b675e6a70c6",
       "slug": "izbb-aliaga-turk-halk-muzigi-koro-konseri-f4e438",
       "title": "İzBB Aliağa Türk Halk Müziği Koro Konseri",
@@ -2078,6 +2173,178 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aziz-vukolosta-akustik-gunler/59e145f0-8377-49c8-af7d-cd34ba0d16e8",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "4174cd13-7c7c-4bb7-a3a5-eeddd48731ee",
+      "slug": "izmir-oda-orkestrasi-konseri-4174cd",
+      "title": "İzmir Oda Orkestrası Konseri",
+      "category": "Konser",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 2,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/4174cd13-22139084.webp",
+      "summary": [
+        "7 Aralık’ta Oda Müziği Konser Serimizde buluşuyoruz!"
+      ],
+      "body": [
+        "Beethoven Yaylı Çalgılar Dörtlüsü Serisi kapsamında gerçekleşecek konserimizde, İzmir Oda Orkestrası sanatçılarından oluşan oda müziği grubumuz, Beethoven’ın Yaylı Çalgılar Dörtlüsü No. 1, Op. 18 ve Dvořák’ın Yaylı Çalgılar Beşlisi No. 2, Op. 77 eserlerini seslendirecek.",
+        "Ahmed Adnan Saygun Sanat Merkezi Küçük Salon’da gerçekleşecek konserimize tüm sanatseverleri bekliyoruz!",
+        "Küçük Salon seyirci kapasitesi 243 kişi ile sınırlıdır.",
+        "Kapı Açılış Saati:19:30",
+        "Konserimiz ücretsizdir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-07T20:00:00+03:00",
+          "end": "2026-12-07T21:30:00+03:00",
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-oda-orkestras-konseri/4174cd13-7c7c-4bb7-a3a5-eeddd48731ee",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "cc39399d-ccac-4b22-b77c-ea1b19f346f2",
+      "slug": "yeniden-sinematek-sergi-elhamra-100-yasinda-1926-2026-cc3939",
+      "title": "Yeniden Sinematek / Sergi: Elhamra 100 Yaşında 1926 – 2026",
+      "category": "Sergi",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/cc39399d-2133e44a.webp",
+      "summary": [
+        "1926’da kapılarını açan Elhamra Sineması’nın 100 yıllık yolculuğu; film afişleri, gazete haberleri, efemeralar, tarihi fotoğraflar ve arşiv belgeleriyle yeniden hayat buluyor."
+      ],
+      "body": [
+        "1926’da kapılarını açan Elhamra Sineması’nın 100 yıllık yolculuğu; film afişleri, gazete haberleri, efemeralar, tarihi fotoğraflar ve arşiv belgeleriyle yeniden hayat buluyor."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-10T17:30:00+03:00",
+          "end": "2027-12-31T10:47:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-sergi-elhamra-100-yasnda-1926-2026/cc39399d-ccac-4b22-b77c-ea1b19f346f2",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "abc5c539-9b88-425b-b292-248b1354ef2d",
+      "slug": "yeniden-sinematek-panel-elhamra-bir-asirlik-seyir-kulturu-abc5c5",
+      "title": "Yeniden Sinematek / Panel - Elhamra: Bir Asırlık Seyir Kültürü",
+      "category": "Toplantı / Panel ",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/abc5c539-cc8223cb.webp",
+      "summary": [
+        "Panel",
+        "Elhamra: Bir Asırlık Seyir Kültürü",
+        "Konuşmacılar:",
+        "Prof. Gülper Refiğ",
+        "Prof. Dr. Oğuz Makal",
+        "Prof. Dr. Şeniz Çıkış",
+        "Moderatör: Emine Uysal Berger",
+        "Tarih: 10 Aralık 2026, Perşembe",
+        "Saat: 18.00"
+      ],
+      "body": [
+        "Panel",
+        "Elhamra: Bir Asırlık Seyir Kültürü",
+        "Konuşmacılar:",
+        "Prof. Gülper Refiğ",
+        "Prof. Dr. Oğuz Makal",
+        "Prof. Dr. Şeniz Çıkış",
+        "Moderatör: Emine Uysal Berger",
+        "Tarih: 10 Aralık 2026, Perşembe",
+        "Saat: 18.00"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-10T18:00:00+03:00",
+          "end": "2026-12-10T19:00:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-panel-elhamra-bir-asrlk-seyir-kulturu/abc5c539-9b88-425b-b292-248b1354ef2d",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "e5288546-7978-40ac-a644-562719a39d3f",
+      "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-ask-resmi-gec-e52885",
+      "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Aşk Resmi Geçidi - The Love Parade",
+      "category": "Sinema",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/e5288546-e7349d8d.webp",
+      "summary": [
+        "10 Aralık 2026, Perşembe",
+        "Aşk Resmi Geçidi - The Love Parade",
+        "Saat: 19.30",
+        "Yer: Elhamra Sahnesi"
+      ],
+      "body": [
+        "Aşk Resmi Geçidi",
+        "The Love Parade",
+        "Yönetmen: Ernst Lubitsch",
+        "Senaryo: Ernest Vajda, Guy Bolton",
+        "Uyarlandığı Eser: Leon Xanrof, Jules Chancel - Le Prince Consort",
+        "Oyuncular: Maurice Chevalier, Jeanette MacDonald, Lupino Lane",
+        "Müzik: W. Franke Harling, John Leipold, Oscar Potoker, Max Terr",
+        "Yapım: 1929 ~ ABD",
+        "Tür: Dram, Romantik, Müzikal",
+        "Süre: 107 dk.",
+        "Dil: İngilizce; Türkçe altyazılı",
+        "1929 Photoplay Ödülleri - Ayın En İyi Filmleri (Aralık), Ayın En İyi Performansları (Maurice Chevalier), Ayın En İyi Performansları (Jeanette MacDonald)",
+        "Konu: Film, kurgusal Sylvania Krallığı’nın bağımsız ve güçlü hükümdarı Kraliçe Louise ile çapkınlığıyla tanınan Kont Alfred Renard arasındaki romantik ilişkiyi konu alıyor. Paris’teki diplomatik görevi sırasında yaşadığı aşk maceraları nedeniyle ülkesine geri çağrılan Alfred, kendisini cezalandırmasını beklediği Kraliçe Louise’in ilgisini çekmeyi başarır. İkili arasında başlayan yakınlaşma kısa sürede aşka dönüşürken evlilikleri, saray yaşamının katı kuralları ve toplumsal roller nedeniyle beklenmedik sorunları beraberinde getirir. Léon Xanrof ve Jules Chancel’in Le Prince Consort adlı eserinden sinemaya uyarlanan film Maurice Chevalier ve Jeanette MacDonald’ın başrol performanslarıyla aşk, evlilik, iktidar ve kadın-erkek ilişkilerini mizahi bir anlatımla ele alıyor. Lubitsch’in kendine özgü zarif mizahını müzik ve romantizmle buluşturan Aşk Resmi Geçidi, yönetmenin ilk sesli filmi olmasının yanı sıra müzikal sinemanın gelişiminde öncü yapımlardan biri olarak kabul ediliyor. Aşk Resmi Geçidi, 5 Şubat 1931 tarihinde Elhamra Sineması’nda Atatürk'ün İzmir'de izlediği son film olmuştur."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-10T19:30:00+03:00",
+          "end": "2026-12-10T22:30:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-ask-resmi-gecidi-the-love-parade/e5288546-7978-40ac-a644-562719a39d3f",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "1840ea3d-ac1c-466c-a694-facd21e75c73",
+      "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-konser-1840ea",
+      "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Konser",
+      "category": "Konser",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/1840ea3d-638a2e12.webp",
+      "summary": [
+        "Konser ve Film Gösterimi Aşk Resmi Geçidi / The Love Parade"
+      ],
+      "body": [
+        "Konser",
+        "Piyanistler:",
+        "Leila Orudzheva",
+        "Emre Alptekin",
+        "Konser Programı:",
+        "Franz Liszt – Macar Rapsodisi No. 2",
+        "Dört El Piyano: Leila Orudzheva ve Emre Alptekin",
+        "Sergei Rachmaninoff – Prelude, Op. 23 No. 4",
+        "Piyano: Leila Orudzheva",
+        "Frédéric Chopin – Scherzo No. 3",
+        "Piyano: Emre Alptekin",
+        "Tarih: 10 Aralık 2026, Perşembe",
+        "Saat: 19.30"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-10T19:30:00+03:00",
+          "end": "2026-12-10T21:30:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-konser/1840ea3d-ac1c-466c-a694-facd21e75c73",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
@@ -2165,6 +2432,48 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "a8b74cb0-2ba6-4f65-8419-fa8c97e6da17",
+      "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-col-aslani-th-a8b74c",
+      "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Çöl Aslanı - The Searchers",
+      "category": "Sinema",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/a8b74cb0-ef4ae10a.webp",
+      "summary": [
+        "13 Aralık 2026, Pazar",
+        "Çöl Aslanı / The Searchers",
+        "Saat: 19.30",
+        "Yer: Elhamra Sahnesi"
+      ],
+      "body": [
+        "Çöl Aslanı",
+        "The Searchers",
+        "Yönetmen: John Ford",
+        "Senaryo: Frank S. Nugent",
+        "Uyarlandığı Eser: Alan LeMay - The Searchers",
+        "Oyuncular: John Wayne, Jeffrey Hunter, Vera Miles",
+        "Müzik: Max Steiner",
+        "Yapım: 1956 ~ ABD",
+        "Tür: Western",
+        "Süre: 119 dk.",
+        "Dil: İngilizce; Türkçe altyazılı",
+        "1958 Altın Küre - En Umut Veren Yeni İsim",
+        "1959 Ulusal Film Koruma Kurulu - Ulusal Film Arşivi",
+        "2022 New Mexico Film Eleştirmenleri - Albuquerque Amerikan Ödülü",
+        "Konu: Alan Le May’in 1954 yılında yazdığı aynı adlı romanından beyaz perdeye uyarlanan ve yönetmen koltuğunda John Ford’un oturduğu filmde ırkçı bir savaş gazisinin kızılderililerin kaçırdığı yeğenini aramak için yollara düşmesi, yıllar süren bu arayış sırasında onu harekete geçiren amacın gittikçe daha tartışmalı bir hale gelişi konu ediliyor. The Searchers, Yayınlanmasından bu yana, bir başyapıt ve gelmiş geçmiş en büyük ve en etkili filmlerden biri olarak kabul edilmektedir. 2008 yılında Amerikan Film Enstitüsü tarafından en büyük Amerikan Western filmi olarak adlandırıldı."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-13T19:30:00+03:00",
+          "end": "2026-12-13T21:30:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-col-aslan-the-searchers/a8b74cb0-2ba6-4f65-8419-fa8c97e6da17",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "104722ab-f99a-4df5-a254-7136101c6b31",
       "slug": "aziz-vukolos-ta-akustik-gunler-104722",
       "title": "Aziz Vukolos'ta Akustik Günler",
@@ -2214,6 +2523,45 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yedi-iklim-yedi-dans-izbb-turk-muzigi-korosu/4cef9728-98b0-4b56-98d7-f7cc654e7cb2",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "427bf101-7a5c-47cd-92f9-a107501d3914",
+      "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-mavi-bar-the-427bf1",
+      "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Mavi Bar - The Blue Gardenia",
+      "category": "Sinema",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/427bf101-ea581fe4.webp",
+      "summary": [
+        "17 Aralık 2026, Perşembe",
+        "Mavi Bar / The Blue Gardenia",
+        "Saat: 19.30",
+        "Yer: Elhamra Sahnesi"
+      ],
+      "body": [
+        "Mavi Bar",
+        "The Blue Gardenia",
+        "Yönetmen: Fritz Lang",
+        "Senaryo: Charles Hoffman",
+        "Uyarlandığı Eser: Vera Caspary - The Gardenia",
+        "Oyuncular: Anne Baxter, Richard Conte, Ann Sothern",
+        "Müzik: Raoul Kraushaar, Dave Kahn",
+        "Yapım: 1953 ~ ABD",
+        "Tür: Suç",
+        "Süre: 90 dk.",
+        "Dil: İngilizce; Türkçe altyazılı",
+        "Konu: 1953 ABD yapımı, Fritz Lang imzalı The Blue Gardenia, Los Angeles’ta telefon operatörü olarak çalışan Norah Larkin’in kendisini beklenmedik bir cinayet soruşturmasının ortasında bulmasını konu alıyor. Yaşadığı duygusal bir hayal kırıklığının ardından çıktığı akşam yemeği, Norah’ın ertesi sabah hatırlayamadığı olaylar ve bir cinayet haberiyle gizemli bir hâl alır. Cinayetin baş şüphelisi olabileceğinden korkan genç kadın, yaşananların ardındaki gerçeği öğrenmeye çalışırken olay, basının da ilgisini çeker. Vera Caspary’nin Gardenia adlı öyküsünden sinemaya uyarlanan film, Anne Baxter, Richard Conte ve Ann Sothern’ü başrollerde buluşturuyor. Suç, şüphe, korku ve toplumsal yargılar gibi temaları ele alan Mavi Gardenya, Fritz Lang’ın kara film türüne özgü atmosferi ve gerilim dolu anlatımıyla dikkat çekiyor."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-17T19:30:00+03:00",
+          "end": "2026-12-17T22:30:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-mavi-bar-the-blue-gardenia/427bf101-7a5c-47cd-92f9-a107501d3914",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
@@ -2301,6 +2649,46 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aziz-vukolosta-akustik-turk-muzigi-konserleri/c82eddba-c8db-45f7-91f5-cb64ce2aa2d1",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "f64328d8-5998-4975-ba4c-83bf6580341f",
+      "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-27-numarali-c-f64328",
+      "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / 27 Numaralı Casus - Dishonored",
+      "category": "Sinema",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/f64328d8-b3e93e86.webp",
+      "summary": [
+        "24 Aralık 2026, Perşembe",
+        "27 Numaralı Casus / Dishonored",
+        "Saat: 19.30",
+        "Yer: Elhamra Sahnesi"
+      ],
+      "body": [
+        "27 Numaralı Casus",
+        "Dishonored",
+        "Yönetmen: Josef von Sternberg",
+        "Senaryo: Josef von Sternberg, Daniel N. Rubin",
+        "Oyuncular: Marlene Dietrich, Victor McLaglen, Gustav von Seyffertitz",
+        "Müzik: Karl Hajos, Herman Hand",
+        "Yapım: 1931 ~ ABD",
+        "Tür: Dram, Romantik, Savaş",
+        "Süre: 91 dk.",
+        "Dil: İngilizce; Türkçe altyazılı",
+        "1931 National Board of Review - NBR Ödülü",
+        "1931 Photoplay Ödülleri - Ayın En İyi Filmleri, Ayın En İyi Performansları (Victor McLaglen), Ayın En İyi Performansları (Marlene Dietrich)",
+        "Konu: Dishonored, Birinci Dünya Savaşı sırasında Avusturya istihbarat servisi tarafından casus olarak görevlendirilen Marie Kolverer’in hikâyesini konu alıyor. Eşini savaşta kaybettikten sonra istihbarat servisine katılan Marie, X-27 kod adıyla gizli görevler üstlenmeye başlar. Başarılı bir casus olarak dikkat çeken genç kadın, Rus istihbarat subayı Albay Kranau ile karşılaşmasının ardından kendisini tehlikeli bir mücadelenin ortasında bulur. Bu karşılaşma, Marie’nin ülkesine duyduğu sadakat ile kişisel duyguları arasında çatışma yaşamasına neden olur. Marlene Dietrich ve Victor McLaglen’ın başrollerini paylaştığı film, aşk, ihanet, fedakârlık ve vatanseverlik temalarını casusluk ve romantizmi harmanlayan bir anlatımla ele alıyor. Josef von Sternberg’in kendine özgü görsel üslubuyla dikkat çeken Dishonored, yönetmenin Marlene Dietrich ile gerçekleştirdiği önemli sinema iş birliklerinden biri olarak öne çıkıyor."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-24T19:30:00+03:00",
+          "end": "2026-12-24T22:30:00+03:00",
+          "venue": "Elhamra Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-27-numaral-casus-dishonored/f64328d8-5998-4975-ba4c-83bf6580341f",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
