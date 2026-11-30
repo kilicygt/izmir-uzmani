@@ -1,14 +1,56 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-29T21:50:09.151Z",
+  "generatedAt": "2026-11-30T15:37:21.268Z",
   "weather": {
     "code": 3,
     "max": 14,
     "min": 9,
     "rain": 0,
-    "wind": 25
+    "wind": 27
   },
   "izbb": [
+    {
+      "title": "İzmir Büyükşehir Belediyesi’ne KalDer’den sürdürülebilirlik ödülü",
+      "date": "2026-11-30",
+      "summary": "İzmir Büyükşehir Belediyesi, sürdürülebilirlik alanındaki kurumsal çalışmalarıyla KalDer Sürdürülebilir Gelecek Ödülleri’nde Jüri Teşvik Ödülü’ne layık görüldü. Ödül, belediyenin farklı hizmet alanlarında yürüttüğü çalışmaların ve ortak yönetim anlayışının başarısını tescilledi.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-buyuksehir-belediyesi-ne-kalder-den-surdurulebilirlik-odulu/59921/156",
+      "id": 59921
+    },
+    {
+      "title": "İzmir’in kadın muhtarları çalıştayda buluşacak",
+      "date": "2026-11-30",
+      "summary": "İzmir Büyükşehir Belediyesi, 5 Aralık Dünya Kadın Hakları Günü kapsamında “Mahalleden Geleceğe Kadın Muhtarlar Çalıştayı” düzenliyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-in-kadin-muhtarlari-calistayda-bulusacak/59920/156",
+      "id": 59920
+    },
+    {
+      "title": "Gaziemir’de su baskınlarına karşı 40 milyon liralık altyapı hamlesi",
+      "date": "2026-11-30",
+      "summary": "İZSU, Gaziemir’in Gazikent Mahallesi’nde yağışlı havalarda yaşanan su baskınlarını önlemek için 1,8 kilometrelik yeni yağmur suyu hattı döşüyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/gaziemir-de-su-baskinlarina-karsi-40-milyon-liralik-altyapi-hamlesi/59919/156",
+      "id": 59919
+    },
+    {
+      "title": "EXPO 2027 ile İzmir’e kalıcı yeşil miras",
+      "date": "2026-11-30",
+      "summary": "İzmir Büyükşehir Belediyesi, 16 Nisan-2 Mayıs 2027 tarihleri arasında düzenlenecek Uluslararası Botanik EXPO 2027 için İnciraltı Kent Ormanı’nda çalışmalarını sürdürüyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/expo-2027-ile-izmir-e-kalici-yesil-miras/59918/156",
+      "id": 59918
+    },
+    {
+      "title": "İzmir Büyükşehir Belediyesi’nden HIV farkındalığı çağrısı",
+      "date": "2026-11-30",
+      "summary": "1 Aralık Dünya AIDS Günü öncesinde İnsan Bağışıklık Yetmezlik Virüsü (HIV) konusunda farkındalık çalışmalarını sürdüren İzmir Büyükşehir Belediyesi, erken tanı, doğru bilgiye erişim ve ayrımcılıkla mücadeleye dikkat çekti.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-buyuksehir-belediyesi-nden-hiv-farkindaligi-cagrisi/59917/156",
+      "id": 59917
+    },
+    {
+      "title": "Karşıyaka’da trafik yükünü hafifletecek çalışma",
+      "date": "2026-11-30",
+      "summary": "İzmir Büyükşehir Belediyesi’nin Karşıyaka 1671 Sokak’ta yürüttüğü yol genişletme ve düzenleme çalışmaları kapsamında kamulaştırma ve yıkımlar sürüyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/karsiyaka-da-trafik-yukunu-hafifletecek-calisma/59916/156",
+      "id": 59916
+    },
     {
       "title": "Genç virtüözler AASSM’de İzmirlileri büyüledi",
       "date": "2026-11-29",
@@ -67,6 +109,42 @@
     }
   ],
   "eshot": [
+    {
+      "title": "20.ttı uluslararası turizm ticaret fuar ve kongresi",
+      "lines": [
+        "92",
+        "610",
+        "650"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "isNew": true
+    },
+    {
+      "title": "İzsu gazi osman paşa blv. 1. etap çalışması",
+      "lines": [
+        "470",
+        "680",
+        "681",
+        "691",
+        "811",
+        "910",
+        "940",
+        "950"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-31",
+      "isNew": true
+    },
+    {
+      "title": "738 geçici durak kaybı",
+      "lines": [
+        "738"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "isNew": true
+    },
     {
       "title": "Çankaya durağının geçici olarak hizmet dışı kalması",
       "lines": [
@@ -170,6 +248,24 @@
       "isNew": false
     },
     {
+      "title": "Asfalt serim çalışmaları nedeniyle 34 No.lu hattımızda geçici güzergah değişikliği",
+      "lines": [
+        "34"
+      ],
+      "start": "2026-11-24",
+      "end": "2026-12-06",
+      "isNew": false
+    },
+    {
+      "title": "838 No.lu hattımızda geçici güzergah değişikliği",
+      "lines": [
+        "838"
+      ],
+      "start": "2026-11-24",
+      "end": "2026-12-06",
+      "isNew": false
+    },
+    {
       "title": "Gümrük hatları izsu çalışması",
       "lines": [
         "34",
@@ -183,6 +279,15 @@
       ],
       "start": "2026-11-21",
       "end": "2027-01-10",
+      "isNew": false
+    },
+    {
+      "title": "817 No.lu hat geçici güzergah değişikliği",
+      "lines": [
+        "817"
+      ],
+      "start": "2026-11-21",
+      "end": "2026-12-05",
       "isNew": false
     },
     {
@@ -201,15 +306,6 @@
       ],
       "start": "2026-11-20",
       "end": "2026-12-03",
-      "isNew": false
-    },
-    {
-      "title": "738 geçici güzergah değişikliği",
-      "lines": [
-        "738"
-      ],
-      "start": "2026-11-19",
-      "end": "2026-12-04",
       "isNew": false
     },
     {
@@ -297,6 +393,18 @@
       "isNew": false
     },
     {
+      "title": "41-42-46 ve 475 No.lu hatlarımızda geçici güzergah değişiklikleri",
+      "lines": [
+        "41",
+        "42",
+        "46",
+        "475"
+      ],
+      "start": "2026-10-22",
+      "end": "2026-12-14",
+      "isNew": false
+    },
+    {
       "title": "78-137-537 geçici güzergah değişikliği",
       "lines": [
         "78",
@@ -346,11 +454,31 @@
       "isNew": false
     },
     {
+      "title": "743,770,783 geçicı güzergah değışıklığı (vatan caddesı)",
+      "lines": [
+        "743",
+        "770",
+        "783"
+      ],
+      "start": "2026-08-04",
+      "end": "2026-12-07",
+      "isNew": false
+    },
+    {
       "title": "829 No.lu hat geçici güzergah değişikliği",
       "lines": [
         "829"
       ],
       "start": "2026-07-24",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "889 No.lu hat geçici güzergah değişiklik duyurusu",
+      "lines": [
+        "889"
+      ],
+      "start": "2026-06-04",
       "end": "2026-12-31",
       "isNew": false
     },
@@ -451,7 +579,7 @@
       "slug": "aziz-vukolos-ta-akustik-gunler-37b50c",
       "category": "Konser",
       "start": "2026-11-30T20:00:00+03:00",
-      "venue": "Aziz Vukolos Kilisesi Kültür Merkezi",
+      "venue": "Aziz Vukolos Kilisesi Kültür Merkezi (Ayavukla Kilisesi)",
       "image": "/images/etkinlikler/otomatik/37b50ce1-2c1ebaa2.webp",
       "free": true
     }
