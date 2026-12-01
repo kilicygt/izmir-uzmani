@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T13:52:40.967Z",
+  "fetchedAt": "2026-12-01T21:21:01.755Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2124,6 +2124,44 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "20422391-0fd0-44fe-be03-e7b4e86d19a7",
+      "slug": "yeni-yil-festivali-sahne-programi-204223",
+      "title": "Yeni Yıl Festivali Sahne Programı",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/20422391-33745687.webp",
+      "summary": [
+        "İzmir Büyükşehir Belediyesi tarafından düzenlenen Yeni Yıl Festivali, 4-31 Aralık tarihleri arasında sizlerle buluşuyor!",
+        "Konserler, canlı müzik performansları, DJ gösterileri ve birbirinden renkli etkinliklerle yeni yıl coşkusunu hep birlikte yaşayacağız.",
+        "Tüm hemşehrilerimizi müzik, eğlence ve yeni yıl heyecanının buluştuğu bu güzel festivale davet ediyoruz!",
+        "Haydi İzmir, yeni yıl coşkusunu birlikte yaşayalım!"
+      ],
+      "body": [
+        "DEĞERLİ İZMİRLİLER!",
+        "Yeni yıl heyecanını, müziğin coşkusunu ve eğlencenin enerjisini hep birlikte yaşamaya hazır mısınız?",
+        "İzmir Büyükşehir Belediyesi tarafından düzenlenen Yeni Yıl Festivali, birbirinden renkli etkinlikleri ve dopdolu sahne programıyla sizleri bekliyor!",
+        "4 Aralık'ta başlayacak ve 31 Aralık'a kadar devam edecek festival boyunca müzik ve eğlence İzmir'de bir araya geliyor.",
+        "Konserlerden canlı müzik performanslarına, DJ gösterilerinden caz dinletilerine, enstrümantal müzik resitallerinden çocuklara özel etkinliklere kadar her yaştan İzmirliye hitap eden birbirinden güzel programlar sizleri bekliyor.",
+        "Yılın son gününde ise özel gösteriler ve sürpriz canlı performanslarla yeni yılı hep birlikte karşılayacağız!",
+        "Haydi İzmir! Sevdiklerinizi de yanınıza alın, bu güzel atmosferin bir parçası olun.",
+        "4-31 Aralık tarihleri arasında Yeni Yıl Festivali'nde buluşalım!",
+        "İzmir Büyükşehir Belediyesi olarak tüm hemşehrilerimizi bu coşkuya ortak olmaya davet ediyoruz.",
+        "Yeni yılın mutluluk, sağlık, huzur ve umut getirmesi dileğiyle...",
+        "Mutlu yıllar İzmir!"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-04T17:30:00+03:00",
+          "end": "2026-12-31T00:30:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeni-yl-festivali-sahne-program/20422391-0fd0-44fe-be03-e7b4e86d19a7",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "f4e43878-fc61-4087-8146-3b675e6a70c6",
       "slug": "izbb-aliaga-turk-halk-muzigi-koro-konseri-f4e438",
       "title": "İzBB Aliağa Türk Halk Müziği Koro Konseri",
@@ -2592,6 +2630,36 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "3fd167bc-f703-4f07-9705-5c7f44d749c9",
+      "slug": "mum-isiginda-barok-masallar-barok-aryalardan-gunumuz-muzigine-sekillen-3fd167",
+      "title": "Mum Işığında Barok Masallar Barok Aryalardan Günümüz Müziğine Şekillenen Bir Mum Işığı Konseri",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/3fd167bc-183b6b2d.webp",
+      "summary": [
+        "Barok aryalarından günümüz müziğine uzanan özel bir müzik yolculuğuna davetlisiniz!",
+        "Sanatçı Nuri Harun Ateş'in sahne alacağı “Mum Işığında Barok Masallar” konserinde, barok dönemin etkileyici aryaları günümüz müziğinin yorumuyla yeniden hayat buluyor. Mum ışıklarının sıcak ve büyüleyici atmosferinde gerçekleşecek bu özel gecede, müziğin farklı dönemleri arasında keyifli ve unutulmaz bir yolculuk sizleri bekliyor."
+      ],
+      "body": [
+        "Tarih: 18 Aralık 2026 Cuma",
+        "Saat: 20.00",
+        "Yer: Aziz Vukolos Kilisesi Kültür Merkezi",
+        "Sanatçı: Nuri Harun Ateş",
+        "Etkinliğimiz ücretsizdir. Tüm müzikseverler davetlidir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-18T20:00:00+03:00",
+          "end": "2026-12-18T21:30:00+03:00",
+          "venue": "Aziz Vukolos Kilisesi Kültür Merkezi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/mum-isgnda-barok-masallar-barok-aryalardan-gunumuz-muzigine-sekillenen-bir-mum-isg-konseri/3fd167bc-f703-4f07-9705-5c7f44d749c9",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "c9cfebe8-d001-4f41-ad2f-7b94b99a151e",
       "slug": "aziz-vukolos-ta-akustik-gunler-c9cfeb",
       "title": "Aziz Vukolos'ta Akustik Günler",
@@ -2718,6 +2786,33 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aziz-vukolosta-akustik-gunler/5e1c2306-f198-42ae-8ac6-8d9418311ec0",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "a5fa041b-a9ba-45c0-97bf-936f795a443a",
+      "slug": "aassm-18-yil-yeni-yil-konseri-luz-casal-a5fa04",
+      "title": "AASSM 18. YIL & YENİ YIL KONSERİ “LUZ CASAL”",
+      "category": "Konser",
+      "organizer": "AASSM Şube Müdürlüğü",
+      "ageLimit": 5,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/a5fa041b-b6fb743c.webp",
+      "summary": [],
+      "body": [
+        "Dünyaca ünlü İspanyol şarkıcı Luz Casal Konseri, 28 Aralık 2026 Pazartesi günü Ahmed Adnan Saygun Sanat Merkezi'nde saat 20.00'de gerçekleştirilecek.",
+        "Ahmed Adnan Saygun Sanat Merkezi açılışının 18. yılı ve Yeni Yıl kutlamaları çerçevesinde düzenlenen konserde, herkesi kendine hayran bırakan, İspanyol müziğinin kadife sesli sanatçısı Luz Casal sahnede olacak.",
+        "Kariyerinin başından beri beş milyondan fazla albüm satan Casal, İspanyol yönetmen Pedro Almodóvar’ın 1992 tarihli Yüksek Topuklar filmiyle özdeşleşmiş “Piensa en mí” (Beni Düşün) şarkısını seslendirerek büyük başarı elde etti. 2012 yılında Latin Grammy Yaşam Boyu Başarı Ödülü'nü kazanan sanatçı İmza attığı 17 albüm, konser turneleri ve güçlü sahne performansıyla, bugün İspanyol müziğinin ve kültürünün en önemli temsilcilerinden biridir.",
+        "28 Aralık Pazartesi günü gerçekleştirilecek konserin biletleri, 4 Aralık Cuma günü kultursanat.izmir.bel.tr adresinden, Ahmed Adnan Saygun Sanat Merkezi, İsmet İnönü Sanat Merkezi ve Konak Vapur İskelesi gişelerinden saat 10.00'da satışa sunulacak. (Gişeler mesai saatleri içerisinde açıktır. Konser günü AASSM gişesi saat 20.00'ye kadar açık olacaktır.)",
+        "Bilet Fiyatı: 850 TL – 600 TL – 500 TL"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-28T20:00:00+03:00",
+          "end": "2026-12-28T21:30:00+03:00",
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aassm-18-yil-yeni-yil-konseri-luz-casal/a5fa041b-a9ba-45c0-97bf-936f795a443a",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
