@@ -1,15 +1,52 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-01T22:45:26.861Z",
+  "generatedAt": "2026-12-02T12:32:46.935Z",
   "weather": {
     "code": 2,
-    "max": 10,
+    "max": 11,
     "min": 6,
-    "rain": 25,
-    "wind": 25
+    "rain": 3,
+    "wind": 24
   },
   "izbb": [],
   "eshot": [
+    {
+      "title": "Anadolu aöf aralık 2026 412 hat duyurusu",
+      "lines": [
+        "171",
+        "277",
+        "290",
+        "304",
+        "353",
+        "390",
+        "412",
+        "465",
+        "470",
+        "471",
+        "472",
+        "476",
+        "490",
+        "515",
+        "676",
+        "690",
+        "878"
+      ],
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "isNew": true
+    },
+    {
+      "title": "Anadolu üniversitesi aöf sınavları aralık 2026",
+      "lines": [
+        "290",
+        "390",
+        "412",
+        "690"
+      ],
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "isNew": true
+    },
     {
       "title": "Seferihisar ilçesi ulamış mahallesi doğalgaz çalışması",
       "lines": [
@@ -272,15 +309,6 @@
       ],
       "start": "2026-11-02",
       "end": "2026-12-06",
-      "isNew": false
-    },
-    {
-      "title": "849 No.lu hattımızda geçici güzergah değişikliği",
-      "lines": [
-        "849"
-      ],
-      "start": "2026-11-02",
-      "end": "2026-12-02",
       "isNew": false
     },
     {
