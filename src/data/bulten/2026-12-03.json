@@ -1,15 +1,39 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T03:56:07.427Z",
+  "generatedAt": "2026-12-03T16:41:26.873Z",
   "weather": {
     "code": 3,
     "max": 12,
     "min": 7,
-    "rain": 23,
+    "rain": 10,
     "wind": 20
   },
   "izbb": [],
   "eshot": [
+    {
+      "title": "Karaya durağımıza alternatif geçici durak tesisi",
+      "lines": [
+        "229",
+        "322",
+        "327",
+        "423",
+        "428",
+        "429",
+        "442",
+        "443",
+        "445",
+        "446",
+        "447",
+        "547",
+        "595",
+        "777",
+        "820",
+        "827"
+      ],
+      "start": "2026-12-03",
+      "end": "2027-04-23",
+      "isNew": true
+    },
     {
       "title": "Anadolu aöf aralık 2026 412 hat duyurusu",
       "lines": [
@@ -124,30 +148,6 @@
       ],
       "start": "2026-11-27",
       "end": "2026-12-04",
-      "isNew": false
-    },
-    {
-      "title": "Karya durağı geçici olarak kullanımdışı kalacaktır",
-      "lines": [
-        "229",
-        "322",
-        "327",
-        "423",
-        "428",
-        "429",
-        "442",
-        "443",
-        "445",
-        "446",
-        "447",
-        "547",
-        "595",
-        "777",
-        "820",
-        "827"
-      ],
-      "start": "2026-11-27",
-      "end": "2027-01-08",
       "isNew": false
     },
     {
@@ -350,17 +350,6 @@
       ],
       "start": "2026-08-07",
       "end": "2027-12-10",
-      "isNew": false
-    },
-    {
-      "title": "743,770,783 geçicı güzergah değışıklığı (vatan caddesı)",
-      "lines": [
-        "743",
-        "770",
-        "783"
-      ],
-      "start": "2026-08-04",
-      "end": "2026-12-07",
       "isNew": false
     },
     {
