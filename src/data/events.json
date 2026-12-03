@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T21:21:01.755Z",
+  "fetchedAt": "2026-12-03T02:31:31.865Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2564,6 +2564,32 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "779701f4-3496-455f-bfb5-bb5132982986",
+      "slug": "izmir-oda-orkestrasi-konseri-779701",
+      "title": "İzmir Oda Orkestrası Konseri",
+      "category": "Konser",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 2,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/779701f4-c8971bed.webp",
+      "summary": [
+        "Polonyalı flüt sanatçısı Zofia Neugebauer, kendine özgü yorumu ve müzikal ifade gücüyle İzmir Oda Orkestrası’nın konuğu oluyor. Deniz Toygür liderliğindeki orkestramız, C. P. E. Bach’ın Re minör Flüt Konçertosu’nu seslendirecek."
+      ],
+      "body": [
+        "Konserin ikinci yarısında Franz Schubert’in Ölüm ve Genç Kız adlı eseri yer alacak. Matthias Claudius’un genç bir kız ile Ölüm arasındaki diyaloğu anlatan şiirinden ilham alan eser, ölümün kaçınılmazlığı ile yaşamın kırılganlığını karşı karşıya getirir.",
+        "16 Aralık Çarşamba akşamı saat 20.00’de Ahmed Adnan Saygun Sanat Merkezi Büyük Salon’da gerçekleşecek konserimizin biletlerini kultursanatbilet.izmir.bel.tr adresinden ve AASSM, İsmet İnönü Sanat Merkezi ile Konak Vapur İskelesi gişelerinden temin edebilirsiniz."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-16T20:00:00+03:00",
+          "end": "2026-12-16T22:00:00+03:00",
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-oda-orkestras-konseri/779701f4-3496-455f-bfb5-bb5132982986",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "427bf101-7a5c-47cd-92f9-a107501d3914",
       "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-mavi-bar-the-427bf1",
       "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / Mavi Bar - The Blue Gardenia",
@@ -2796,7 +2822,7 @@
       "organizer": "AASSM Şube Müdürlüğü",
       "ageLimit": 5,
       "admission": null,
-      "image": "/images/etkinlikler/otomatik/a5fa041b-b6fb743c.webp",
+      "image": "/images/etkinlikler/otomatik/a5fa041b-040596cc.webp",
       "summary": [],
       "body": [
         "Dünyaca ünlü İspanyol şarkıcı Luz Casal Konseri, 28 Aralık 2026 Pazartesi günü Ahmed Adnan Saygun Sanat Merkezi'nde saat 20.00'de gerçekleştirilecek.",
