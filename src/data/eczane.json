@@ -1,1102 +1,1102 @@
 {
-  "fetchedAt": "2026-12-02T04:28:27.070Z",
-  "dutyStart": "2026-12-01T08:00:00",
+  "fetchedAt": "2026-12-03T04:52:50.991Z",
+  "dutyStart": "2026-12-02T08:00:00",
   "source": "https://openapi.izmir.bel.tr/api/ibb/nobetcieczaneler",
   "pharmacies": [
     {
-      "name": "Bahar Eczanesi",
+      "name": "Edikli Eczanesi",
       "region": "Aliağa",
       "note": null,
-      "address": "Kültür Mah. Atatürk Cad.No:66",
+      "address": "Kurtulus Mah. Fevzipasa Cad. No:120/A Aliaga-İzmir",
       "phone": {
-        "tel": "+902326167321",
-        "label": "0232 616 73 21"
+        "tel": "+902326170998",
+        "label": "0232 617 09 98"
       },
-      "lat": 38.802824,
-      "lng": 26.970419,
+      "lat": 38.796288,
+      "lng": 26.974554,
       "ilceler": [
         "Aliağa"
       ]
     },
     {
-      "name": "Yazal Eczanesi",
+      "name": "Yeni Şakran Eczanesi",
       "region": "Yeni Şakran",
       "note": "Saat 21:00 sonrası icap nöbeti (kapıdaki numarayı arayın)",
-      "address": "Sayfiye Mah. Kazim Dirik Cad.No:58/Ayeni Sakran-Aliaga/İzmir",
+      "address": "Sayfiye Mah. N.Kemal Cad. No:79/B",
       "phone": {
-        "tel": "+902326287143",
-        "label": "0232 628 71 43"
+        "tel": "+902326288828",
+        "label": "0232 628 88 28"
       },
-      "lat": 38.889168,
-      "lng": 27.065746,
+      "lat": 38.888971,
+      "lng": 27.065727,
       "ilceler": [
         "Aliağa"
       ]
     },
     {
-      "name": "Yeni Göksen Eczanesi",
+      "name": "Yalçinkaya Eczanesi",
       "region": "Balçova",
       "note": null,
-      "address": "Onur Mah.Kaan Sok. No:5/B Balçova",
+      "address": "Fevzi Çakmak Mh. Sakarya Cd.17",
       "phone": {
-        "tel": "+902322779989",
-        "label": "0232 277 99 89"
+        "tel": "+902322782291",
+        "label": "0232 278 22 91"
       },
-      "lat": 38.389619,
-      "lng": 27.051042,
+      "lat": 38.384961,
+      "lng": 27.056628,
       "ilceler": [
         "Balçova"
       ]
     },
     {
-      "name": "Göksel Eczanesi",
+      "name": "Derin Mavi Eczanesi",
       "region": "Balçova 2",
       "note": null,
-      "address": "Korutürk Mah. Mithatpaşa Cad. No:283/A",
+      "address": "Korutürk Mah. Vali Hüseyin Öğütçen Cad. No:55/A-3",
       "phone": {
-        "tel": "+902322787840",
-        "label": "0232 278 78 40"
+        "tel": "+902322782884",
+        "label": "0232 278 28 84"
       },
-      "lat": 38.393197,
-      "lng": 27.034634,
+      "lat": 38.389787,
+      "lng": 27.038118,
       "ilceler": [
         "Balçova"
       ]
     },
     {
-      "name": "Bayindir Pinar Eczanesi",
+      "name": "Karabenek Eczanesi",
       "region": "Bayındır",
       "note": null,
-      "address": "Mithatpasa Mah.Hastane Cad.No:16 Bayindir",
+      "address": "Mithatpasa Mah.Hastane Cad. No:6 Bayindir",
       "phone": {
-        "tel": "+902325814404",
-        "label": "0232 581 44 04"
+        "tel": "+902325817045",
+        "label": "0232 581 70 45"
       },
-      "lat": 38.22133,
-      "lng": 27.649414,
+      "lat": 38.221525,
+      "lng": 27.649199,
       "ilceler": [
         "Bayındır"
       ]
     },
     {
-      "name": "Bayrakli Eczanesi",
+      "name": "Ceyhan Eczanesi",
       "region": "Bayraklı",
       "note": null,
-      "address": "Bayrakli Mah. Ord. Prof. Dr. Ekrem Akurgal Sok. No:34/A",
+      "address": "Alparslan Mah. 1620/15 Sok. No:7/1b",
       "phone": {
-        "tel": "+902323717140",
-        "label": "0232 371 71 40"
+        "tel": "+902323454523",
+        "label": "0232 345 45 23"
       },
-      "lat": 38.464052,
-      "lng": 27.166096,
+      "lat": 38.470031,
+      "lng": 27.166693,
       "ilceler": [
         "Bayraklı"
       ]
     },
     {
-      "name": "Onur Eczanesi",
+      "name": "Bagdatoglu Eczanesi",
       "region": "Gümüşpala",
       "note": "Saat 24:00 sonrası: Karşiyaka 4 bölgesindeki eczane",
-      "address": "Onur Mah.7371/2 Sokak No:28/A Bayrakli",
+      "address": "Emek Mah. 7226 Sokak No:41/A Bayrakli",
       "phone": {
-        "tel": "+902323634888",
-        "label": "0232 363 48 88"
+        "tel": "+902328673297",
+        "label": "0232 867 32 97"
       },
-      "lat": 38.484236,
-      "lng": 27.133199,
+      "lat": 38.470451,
+      "lng": 27.129699,
       "ilceler": [
         "Bayraklı",
         "Karşıyaka"
       ]
     },
     {
-      "name": "Merkez Eczanesi",
+      "name": "Kermes Eczanesi",
       "region": "Bergama",
       "note": null,
-      "address": "Barbaros Mah. Bankalar Cad. No:41/A Bergama/İzmir",
+      "address": "Ertuğrul Mah. Cumhuriyet Cad. No:41",
       "phone": {
-        "tel": "+902326331068",
-        "label": "0232 633 10 68"
+        "tel": "+902326331520",
+        "label": "0232 633 15 20"
       },
-      "lat": 39.120605,
-      "lng": 27.179393,
+      "lat": 39.118243,
+      "lng": 27.177448,
       "ilceler": [
         "Bergama"
       ]
     },
     {
-      "name": "Gönen Eczanesi",
+      "name": "İncir Eczanesi",
       "region": "Beydağ",
       "note": "Saat 01:00 sonrası icap nöbeti (kapıdaki numarayı arayın)",
-      "address": "Atatürk Mah. Nazilli Cad. No:18",
+      "address": "Atatürk Mah. Yusuf Doğan Cad. No:21",
       "phone": {
-        "tel": "+902325926868",
-        "label": "0232 592 68 68"
+        "tel": "+902325929810",
+        "label": "0232 592 98 10"
       },
-      "lat": 38.08495,
-      "lng": 28.208735,
+      "lat": 38.085121,
+      "lng": 28.20933,
       "ilceler": [
         "Beydağ"
       ]
     },
     {
-      "name": "Ayas Eczanesi",
+      "name": "Yildiz Eczanesi",
       "region": "Altındağ",
       "note": "Saat 24:00 sonrası: Çamdibi bölgesindeki eczane",
-      "address": "Zafer Mah. Kemalpaşa Cad. No:118/A",
+      "address": "Zafer Mah. Yener Cad. No:25/B",
       "phone": {
-        "tel": "+902324334322",
-        "label": "0232 433 43 22"
+        "tel": "+902324676727",
+        "label": "0232 467 67 27"
       },
-      "lat": 38.425614,
-      "lng": 27.200799,
+      "lat": 38.422392,
+      "lng": 27.205131,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Yeni Ömür Eczanesi",
+      "name": "Belgin Öztürk Eczanesi",
       "region": "Atatürk",
       "note": null,
-      "address": "İnönü Mah.784 Sok. No:18/A",
+      "address": "İnönü Mah. Turgut Reis Cad. No:61/A",
       "phone": {
-        "tel": "+902323882102",
-        "label": "0232 388 21 02"
+        "tel": "+902323393920",
+        "label": "0232 339 39 20"
       },
-      "lat": 38.478542,
-      "lng": 27.210834,
+      "lat": 38.483805,
+      "lng": 27.209671,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Ordu Eczanesi",
+      "name": "Harika Eczanesi",
       "region": "Atatürk Osmangazi",
       "note": null,
-      "address": "Osmangazi Mh. 597 Sk. No:48/A",
+      "address": "Atatürk Mah. Yavuz Cad. No:148/A",
       "phone": {
-        "tel": "+902323418487",
-        "label": "0232 341 84 87"
+        "tel": "+902323425500",
+        "label": "0232 342 55 00"
       },
-      "lat": 38.472052,
-      "lng": 27.187707,
+      "lat": 38.474752,
+      "lng": 27.196263,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Bornova Emek Eczanesi",
+      "name": "Öz Eczanesi",
       "region": "Bornova 1",
       "note": null,
-      "address": "Ergene Mah. 454/1 Sok. No:4/1b",
+      "address": "Ergene Mah. 458 Sok. B Blok No:11b",
       "phone": {
-        "tel": "+902323422122",
-        "label": "0232 342 21 22"
+        "tel": "+902327309214",
+        "label": "0232 730 92 14"
       },
-      "lat": 38.467885,
-      "lng": 27.219934,
+      "lat": 38.468548,
+      "lng": 27.218936,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Kaftan Eczanesi",
+      "name": "Arzum Eczanesi",
       "region": "Bornova 2",
       "note": null,
-      "address": "Kazim Dirik Mah.Ankara Cad.No:233",
+      "address": "Kazim Dirik Mah.Süvari Cad.No:51/A Bornova İzmir",
       "phone": {
-        "tel": "+902323480869",
-        "label": "0232 348 08 69"
+        "tel": "+902323421432",
+        "label": "0232 342 14 32"
       },
-      "lat": 38.458538,
-      "lng": 27.20879,
+      "lat": 38.460996,
+      "lng": 27.212849,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Betül Eczanesi",
+      "name": "Tülün Eczanesi",
       "region": "Bornova 3",
       "note": null,
-      "address": "Kazim Dirik Mah. Mustafa Kemal Cad. No:120/1-B",
+      "address": "Manavkuyu Mah. 275/2 Sok. A Blok No:12",
       "phone": {
-        "tel": "+902323887677",
-        "label": "0232 388 76 77"
+        "tel": "+902323435012",
+        "label": "0232 343 50 12"
       },
-      "lat": 38.461554,
-      "lng": 27.20405,
+      "lat": 38.461616,
+      "lng": 27.191105,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Mevlana Şifa Eczanesi",
+      "name": "Bornova Aksahin Eczanesi",
       "region": "Bornova 4",
       "note": null,
-      "address": "Mevlana M. 1727 Sk. No:46/A",
+      "address": "Mevlana Mh. 1700 Sk. No:37/B",
       "phone": {
-        "tel": "+902323744411",
-        "label": "0232 374 44 11"
+        "tel": "+902323730690",
+        "label": "0232 373 06 90"
       },
-      "lat": 38.448597,
-      "lng": 27.233137,
+      "lat": 38.45027,
+      "lng": 27.238287,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Adalar Eczanesi",
+      "name": "Çerçevik Eczanesi",
       "region": "Çamdibi",
       "note": null,
-      "address": "Barbaros Mah.5234 Sok. No:17/A",
+      "address": "4049 Sok.No:61/A Yesilova Mah.",
       "phone": {
-        "tel": "+902324619290",
-        "label": "0232 461 92 90"
+        "tel": "+902324351941",
+        "label": "0232 435 19 41"
       },
-      "lat": 38.437148,
-      "lng": 27.193775,
+      "lat": 38.434643,
+      "lng": 27.206462,
       "ilceler": [
         "Bornova",
         "Konak"
       ]
     },
     {
-      "name": "Karadeniz Eczanesi",
+      "name": "Pinarbaşi Eczanesi",
       "region": "Pınarbaşı",
       "note": "Saat 24:00 sonrası: Çamdibi bölgesindeki eczane",
-      "address": "Gürpinar Mah. 7058 Sok. No:14a Pinarbaşi",
+      "address": "Kemal Paşa Mah. 7055 Sok. No:34/A Pinarbaşi",
       "phone": {
-        "tel": "+902324786606",
-        "label": "0232 478 66 06"
+        "tel": "+902324791702",
+        "label": "0232 479 17 02"
       },
-      "lat": 38.429856,
-      "lng": 27.273705,
+      "lat": 38.429891,
+      "lng": 27.269923,
       "ilceler": [
         "Bornova"
       ]
     },
     {
-      "name": "Buca Neşe Eczanesi",
+      "name": "Buca Can Eczanesi",
       "region": "Buca 1",
       "note": null,
-      "address": "Özmen Cad. No:130",
+      "address": "Vali Rahmi Bey Mh.Özmen Cad.124/A",
       "phone": {
-        "tel": "+902324877566",
-        "label": "0232 487 75 66"
+        "tel": "+902324526416",
+        "label": "0232 452 64 16"
       },
-      "lat": 38.385428,
-      "lng": 27.166137,
+      "lat": 38.385229,
+      "lng": 27.166398,
       "ilceler": [
         "Buca"
       ]
     },
     {
-      "name": "Buca Yildiz Eczanesi",
+      "name": "Ardiç Eczanesi",
       "region": "Buca 2",
       "note": null,
-      "address": "Yildiz Mah. 206/5 Sok. No:91/B",
+      "address": "Çamlikule Mah. 200/17 Sok. No:10/B",
       "phone": {
-        "tel": "+902324535025",
-        "label": "0232 453 50 25"
+        "tel": "+902326082143",
+        "label": "0232 608 21 43"
       },
-      "lat": 38.372105,
-      "lng": 27.17844,
+      "lat": 38.370667,
+      "lng": 27.172079,
       "ilceler": [
         "Buca"
       ]
     },
     {
-      "name": "Yeni Handan Eczanesi",
+      "name": "Kervan Eczanesi",
       "region": "Evka 1",
       "note": "Saat 24:00 sonrası: Buca 1 bölgesindeki eczane",
-      "address": "Yaylacik Mh. Gaziosmanpaşa Cd.No:128/B",
+      "address": "Çamlik Mah. 850 Sok. No:29/B",
       "phone": {
-        "tel": "+902324400205",
-        "label": "0232 440 02 05"
+        "tel": "+902324876626",
+        "label": "0232 487 66 26"
       },
-      "lat": 38.395972,
-      "lng": 27.175862,
+      "lat": 38.402186,
+      "lng": 27.159691,
       "ilceler": [
         "Buca"
       ]
     },
     {
-      "name": "Derman Eczanesi",
+      "name": "Akti Eczanesi",
       "region": "Gediz",
       "note": "Saat 01:00 sonrası: Şirinyer bölgesindeki eczane",
-      "address": "Yeşilbağlar Mah. 647/1 Sok. No:61/A",
+      "address": "İnönü Mah. 682/4 Sok. No:16/1",
       "phone": {
-        "tel": "+902322542811",
-        "label": "0232 254 28 11"
+        "tel": "+902322760904",
+        "label": "0232 276 09 04"
       },
-      "lat": 38.370507,
-      "lng": 27.15295,
+      "lat": 38.360604,
+      "lng": 27.14505,
       "ilceler": [
         "Buca",
         "Karabağlar"
       ]
     },
     {
-      "name": "Sirinyer Yonca Eczanesi",
+      "name": "Sirinyer Eczanesi",
       "region": "Şirinyer",
       "note": null,
-      "address": "İnklap Mah.Mehmet Akif Cad. No:81",
+      "address": "Efeler Mah. 325 Sok. No:49/A",
       "phone": {
-        "tel": "+902324390908",
-        "label": "0232 439 09 08"
+        "tel": "+902324875765",
+        "label": "0232 487 57 65"
       },
-      "lat": 38.393308,
-      "lng": 27.142808,
+      "lat": 38.38947,
+      "lng": 27.15515,
       "ilceler": [
         "Buca"
       ]
     },
     {
-      "name": "Canan Eczanesi",
+      "name": "Rüzgar Eczanesi",
       "region": "Çeşme",
       "note": null,
-      "address": "İlica Mh.5065 Sk. No:54/A",
+      "address": "Alaçati Mh. Alaçati Atatürk Cd. No:23/A",
       "phone": {
-        "tel": "+902327231481",
-        "label": "0232 723 14 81"
+        "tel": "+902327160828",
+        "label": "0232 716 08 28"
       },
-      "lat": 38.304801,
-      "lng": 26.364605,
+      "lat": 38.288356,
+      "lng": 26.375845,
       "ilceler": [
         "Çeşme"
       ]
     },
     {
-      "name": "Atasoy Eczanesi",
+      "name": "Umut Eczanesi",
       "region": "Çeşme",
       "note": null,
-      "address": "İsmet İnönü Mah. 2001 Sok. No:84/B",
+      "address": "Fahrettinpaşa Mah. 2222/1 Sok. No:4a",
       "phone": {
-        "tel": "+902327121258",
-        "label": "0232 712 12 58"
+        "tel": "+902322029481",
+        "label": "0232 202 94 81"
       },
-      "lat": 38.325753,
-      "lng": 26.307831,
+      "lat": 38.317894,
+      "lng": 26.326073,
       "ilceler": [
         "Çeşme"
       ]
     },
     {
-      "name": "Egegül Eczanesi",
+      "name": "Naz Eczanesi",
       "region": "Çiğli",
       "note": null,
-      "address": "Dere Cd. No:12/A",
+      "address": "Ataşehir Mh. 8019/23 Sk. No:1/A",
       "phone": {
-        "tel": "+902323290061",
-        "label": "0232 329 00 61"
+        "tel": "+902323763637",
+        "label": "0232 376 36 37"
       },
-      "lat": 38.492499,
-      "lng": 27.065572,
+      "lat": 38.483031,
+      "lng": 27.058808,
       "ilceler": [
         "Çiğli"
       ]
     },
     {
-      "name": "Çiğli Kent Eczanesi",
+      "name": "Turgay Eczanesi",
       "region": "Çiğli",
       "note": null,
-      "address": "Küçük Çiğli Mh. 8780/33 No:15",
+      "address": "Yenimahalle Mah 8764/5 Sok No:24/A",
       "phone": {
-        "tel": "+902323252221",
-        "label": "0232 325 22 21"
+        "tel": "+902323722005",
+        "label": "0232 372 20 05"
       },
-      "lat": 38.49848,
-      "lng": 27.047721,
+      "lat": 38.500153,
+      "lng": 27.051286,
       "ilceler": [
         "Çiğli"
       ]
     },
     {
-      "name": "Hayat Eczanesi",
+      "name": "Demir Eczanesi",
       "region": "Çiğli",
       "note": null,
-      "address": "Balatçik Mah. 8914 Sok. No:6/A",
+      "address": "Uğur Mumcu Mah. 8790/5 Sok. No:132/B",
       "phone": {
-        "tel": "+902323861942",
-        "label": "0232 386 19 42"
+        "tel": "+902325114446",
+        "label": "0232 511 44 46"
       },
-      "lat": 38.510967,
-      "lng": 27.040493,
+      "lat": 38.526261,
+      "lng": 27.046952,
       "ilceler": [
         "Çiğli"
       ]
     },
     {
-      "name": "Okyanus Eczanesi",
+      "name": "Oran Eczanesi",
       "region": "Çandarlı",
       "note": null,
-      "address": "Çandarli Mh.Bergama Cd. No:1/C",
+      "address": "İslam Mah. Hürriyet Meydani No:22/2 Çandarli-İzmir",
       "phone": {
-        "tel": "+902326732026",
-        "label": "0232 673 20 26"
+        "tel": "+902326731088",
+        "label": "0232 673 10 88"
       },
-      "lat": 38.93613,
-      "lng": 26.934701,
+      "lat": 38.935683,
+      "lng": 26.934613,
       "ilceler": [
         "Dikili"
       ]
     },
     {
-      "name": "Çavdar Eczanesi",
+      "name": "Okudur Eczanesi",
       "region": "Dikili",
       "note": null,
-      "address": "Salim Bey Mh. Atatürk Cd. No:14/E",
+      "address": "İsmetpaşa Mah 9 Sok No:3/C",
       "phone": {
-        "tel": "+902326714114",
-        "label": "0232 671 41 14"
+        "tel": "+902326712211",
+        "label": "0232 671 22 11"
       },
-      "lat": 39.070184,
-      "lng": 26.887687,
+      "lat": 39.071035,
+      "lng": 26.888878,
       "ilceler": [
         "Dikili"
       ]
     },
     {
-      "name": "Ayşin Eczanesi",
+      "name": "Yağiz Eczanesi",
       "region": "Eski Foça",
       "note": null,
-      "address": "Atatürk Mah. 99 Sk. No:28/75",
+      "address": "Kazim Dirik Mah. Foça İzmir Karayolu Sok. No:68",
       "phone": {
-        "tel": "+902328127071",
-        "label": "0232 812 70 71"
+        "tel": "+902328127707",
+        "label": "0232 812 77 07"
       },
-      "lat": 38.658643,
-      "lng": 26.764642,
+      "lat": 38.659161,
+      "lng": 26.852005,
       "ilceler": [
         "Foça"
       ]
     },
     {
-      "name": "Akpinar Eczanesi",
+      "name": "Kivanç Eczanesi",
       "region": "Yeni Foça",
       "note": "Saat 24:00 sonrası icap nöbeti (kapıdaki numarayı arayın)",
-      "address": "Mustafa Kemal Atatürk Mh.İzmir Cd. No:77 Foça İzmir",
+      "address": "Girne Cad. No:18 Yeni Foça",
       "phone": {
-        "tel": "+902328148200",
-        "label": "0232 814 82 00"
+        "tel": "+902328146031",
+        "label": "0232 814 60 31"
       },
-      "lat": 38.738668,
-      "lng": 26.839345,
+      "lat": 38.740882,
+      "lng": 26.837295,
       "ilceler": [
         "Foça"
       ]
     },
     {
-      "name": "Güneş Eczanesi",
+      "name": "Şentürk Eczanesi",
       "region": "Gaziemir",
       "note": null,
-      "address": "Gazi Mah. Önder Cad. No:97/1a",
+      "address": "Abdülhamit Yavuz Cd. 38/C",
       "phone": {
-        "tel": "+902322510990",
-        "label": "0232 251 09 90"
+        "tel": "+902322522756",
+        "label": "0232 252 27 56"
       },
-      "lat": 38.325214,
-      "lng": 27.135661,
+      "lat": 38.316727,
+      "lng": 27.13082,
       "ilceler": [
         "Gaziemir"
       ]
     },
     {
-      "name": "Eylül Eczanesi",
+      "name": "Selma Eczanesi",
       "region": "Sarnıç",
       "note": "Saat 24:00 sonrası: Gaziemir bölgesindeki eczane",
-      "address": "Atatürk Mah. 1045/1 Sok. No:7/A Sarniç",
+      "address": "Hürriyet Mah. Büyük Menderes Cad. No:220/A Sarniç",
       "phone": {
-        "tel": "+902322811718",
-        "label": "0232 281 17 18"
+        "tel": "+902322814700",
+        "label": "0232 281 47 00"
       },
-      "lat": 38.294137,
-      "lng": 27.174929,
+      "lat": 38.298772,
+      "lng": 27.179039,
       "ilceler": [
         "Gaziemir"
       ]
     },
     {
-      "name": "Ritim Eczanesi",
+      "name": "Yali Eczanesi",
       "region": "Güzelbahçe",
       "note": null,
-      "address": "Kahramandere Mah. Ata Cad. No:52/C Güzelbahçe",
+      "address": "Yali Mah. İstikbal Cad. No:28/A",
       "phone": {
-        "tel": "+902322033742",
-        "label": "0232 203 37 42"
+        "tel": "+902322340734",
+        "label": "0232 234 07 34"
       },
-      "lat": 38.358674,
-      "lng": 26.874997,
+      "lat": 38.376369,
+      "lng": 26.891886,
       "ilceler": [
         "Güzelbahçe"
       ]
     },
     {
-      "name": "Ege İnci Eczanesi",
+      "name": "Ada Eczanesi",
       "region": "Basın Sitesi",
       "note": null,
-      "address": "Basınsitesi Mah. 170 Sok. No:4/A",
+      "address": "Vatan Mah. Polat Cad. No:107/A",
       "phone": {
-        "tel": "+902322448611",
-        "label": "0232 244 86 11"
+        "tel": "+902325789057",
+        "label": "0232 578 90 57"
       },
-      "lat": 38.398213,
-      "lng": 27.098175,
+      "lat": 38.39647,
+      "lng": 27.104668,
       "ilceler": [
         "Karabağlar"
       ]
     },
     {
-      "name": "Ulu Eczanesi",
+      "name": "Kocagil Eczanesi",
       "region": "Bozyaka",
       "note": null,
-      "address": "Bozyaka-3013 Sok. No:28/A",
+      "address": "Coşkun Kale Sok. Cennetoğlu Mah. No:103/B",
       "phone": {
-        "tel": "+902322616151",
-        "label": "0232 261 61 51"
+        "tel": "+902322534660",
+        "label": "0232 253 46 60"
       },
-      "lat": 38.391432,
-      "lng": 27.121153,
+      "lat": 38.386954,
+      "lng": 27.131664,
       "ilceler": [
         "Karabağlar"
       ]
     },
     {
-      "name": "Eczane Yeni Eczanesi",
+      "name": "Özirem Eczanesi",
       "region": "Eskiizmir-Cennetçeşme",
       "note": "Saat 24:00 sonrası: Bozyaka bölgesindeki eczane",
-      "address": "Gazi Mh. Eskiizmir Cd. No:662/A Eskiizmir",
+      "address": "Ali Fuat Cebesoy Mah. 9135/4 Sok. No:13/B Eskiizmir",
       "phone": {
-        "tel": "+902322711099",
-        "label": "0232 271 10 99"
+        "tel": "+902322262699",
+        "label": "0232 226 26 99"
       },
-      "lat": 38.370849,
-      "lng": 27.107644,
+      "lat": 38.382896,
+      "lng": 27.112482,
       "ilceler": [
         "Karabağlar"
       ]
     },
     {
-      "name": "Okyanus Eczanesi",
+      "name": "Yeniçamlik Eczanesi",
       "region": "Karabağlar",
       "note": null,
-      "address": "Yunus Emre Mah. 4012 Sok. No:55/A",
+      "address": "Selvili Mah.4130 Sk. No:1/C",
       "phone": {
-        "tel": "+902322375737",
-        "label": "0232 237 57 37"
+        "tel": "+902322648709",
+        "label": "0232 264 87 09"
       },
-      "lat": 38.377175,
-      "lng": 27.132105,
+      "lat": 38.374785,
+      "lng": 27.126407,
       "ilceler": [
         "Karabağlar"
       ]
     },
     {
-      "name": "Gözde Eczanesi",
+      "name": "Firat Eczanesi",
       "region": "Yeşilyurt",
       "note": "Saat 24:00 sonrası: Basin Sitesi bölgesindeki eczane",
-      "address": "9033 Sok. No:21/A Yesilyurt",
+      "address": "Kazim Karabekir Mh. 9022 Sk. No:22/A",
       "phone": {
-        "tel": "+902322454042",
-        "label": "0232 245 40 42"
+        "tel": "+902322439494",
+        "label": "0232 243 94 94"
       },
-      "lat": 38.396745,
-      "lng": 27.112284,
+      "lat": 38.392906,
+      "lng": 27.113492,
       "ilceler": [
         "Karabağlar"
       ]
     },
     {
-      "name": "Yeni Karaburun Eczanesi",
+      "name": "Saadet Eczanesi",
       "region": "Karaburun",
       "note": "Saat 19:00 sonrası icap nöbeti (kapıdaki numarayı arayın)",
-      "address": "Merkez Mah.No:1 Karaburun",
+      "address": "İskele Mh. Kepez Cd. No:19/A",
       "phone": {
-        "tel": "+902327312403",
-        "label": "0232 731 24 03"
+        "tel": "+902327313397",
+        "label": "0232 731 33 97"
       },
-      "lat": 38.636037,
-      "lng": 26.510373,
+      "lat": 38.634972,
+      "lng": 26.522727,
       "ilceler": [
         "Karaburun"
       ]
     },
     {
-      "name": "Mordogan Ege Eczanesi",
+      "name": "Baran Eczanesi",
       "region": "Mordoğan",
       "note": "Saat 19:00 sonrası icap nöbeti (kapıdaki numarayı arayın)",
-      "address": "Mordoğan Mh. Fatih Cd. No:10",
+      "address": "Fatih Cd.No.2/B Mordogan",
       "phone": {
-        "tel": "+902327375520",
-        "label": "0232 737 55 20"
+        "tel": "+902323476742",
+        "label": "0232 347 67 42"
       },
-      "lat": 38.517947,
-      "lng": 26.625422,
+      "lat": 38.518282,
+      "lng": 26.625497,
       "ilceler": [
         "Karaburun"
       ]
     },
     {
-      "name": "Anayurt Eczanesi",
+      "name": "Resadiye Eczanesi",
       "region": "Karşıyaka 1",
       "note": null,
-      "address": "Aksoy Mah. Girne Bulvari No:36/9a",
+      "address": "1748 Sok.No:44/A-B",
       "phone": {
-        "tel": "+902321690500",
-        "label": "0232 169 05 00"
+        "tel": "+902323810860",
+        "label": "0232 381 08 60"
       },
-      "lat": 38.454852,
-      "lng": 27.106843,
+      "lat": 38.452598,
+      "lng": 27.108301,
       "ilceler": [
         "Karşıyaka"
       ]
     },
     {
-      "name": "Beyaz Eczanesi",
+      "name": "Nota Eczanesi",
       "region": "Karşıyaka 2",
       "note": null,
-      "address": "Bahçelievler Mah. Gün Sazak Bulvari No:30/C",
+      "address": "Bahriye Üçok Mah. Girne Bulvari No:166/A",
       "phone": {
-        "tel": "+902323661862",
-        "label": "0232 366 18 62"
+        "tel": "+902323651404",
+        "label": "0232 365 14 04"
       },
-      "lat": 38.467349,
-      "lng": 27.112699,
+      "lat": 38.464544,
+      "lng": 27.109039,
       "ilceler": [
         "Karşıyaka"
       ]
     },
     {
-      "name": "Eraslan Eczanesi",
+      "name": "Hande Eczanesi",
       "region": "Karşıyaka 3",
       "note": null,
-      "address": "Atakent Mah. Cengiz Topel Cad. No:48/F",
+      "address": "Sehitler Bulvari No:27/B Bostanli",
       "phone": {
-        "tel": "+902323620068",
-        "label": "0232 362 00 68"
+        "tel": "+902323622646",
+        "label": "0232 362 26 46"
       },
-      "lat": 38.461913,
-      "lng": 27.088562,
+      "lat": 38.458516,
+      "lng": 27.099241,
       "ilceler": [
         "Karşıyaka"
       ]
     },
     {
-      "name": "Sencer Eczanesi",
+      "name": "Cadde Karşiyaka Eczanesi",
       "region": "Karşıyaka 4",
       "note": null,
-      "address": "Şemikler Mah. 1671 Sok. No:410/A",
+      "address": "Fikri Altay Mah. Ordu Bulvari No:174/B",
       "phone": {
-        "tel": "+902323693769",
-        "label": "0232 369 37 69"
+        "tel": "+902323301030",
+        "label": "0232 330 10 30"
       },
-      "lat": 38.471649,
-      "lng": 27.093356,
+      "lat": 38.471365,
+      "lng": 27.099771,
       "ilceler": [
         "Karşıyaka"
       ]
     },
     {
-      "name": "Yeni Mercan Eczanesi",
+      "name": "Eczanecan Eczanesi",
       "region": "Kemalpaşa",
       "note": null,
-      "address": "Mehmet Akif Ersoy Mah. 157 Sok. No:39/A",
+      "address": "8 Eylül Mah. 134 Sok. No:11/A",
       "phone": {
-        "tel": "+902328785606",
-        "label": "0232 878 56 06"
+        "tel": "+902328788912",
+        "label": "0232 878 89 12"
       },
-      "lat": 38.431092,
-      "lng": 27.417932,
+      "lat": 38.430093,
+      "lng": 27.412098,
       "ilceler": [
         "Kemalpaşa"
       ]
     },
     {
-      "name": "Kinik Eczanesi",
+      "name": "Yazgan Eczanesi",
       "region": "Kınık",
       "note": null,
-      "address": "Cumhuriyet Cad. No:1/G Kinik",
+      "address": "Fatih Mah. M.Akif Ersoy Cad. No:29/A Kinik-İzmir",
       "phone": {
-        "tel": "+902326871073",
-        "label": "0232 687 10 73"
+        "tel": "+902326880607",
+        "label": "0232 688 06 07"
       },
-      "lat": 39.08691,
-      "lng": 27.382753,
+      "lat": 39.091322,
+      "lng": 27.349776,
       "ilceler": [
         "Kınık"
       ]
     },
     {
-      "name": "Bir Eylül Eczanesi",
+      "name": "Buse Eczanesi",
       "region": "Kiraz",
       "note": null,
-      "address": "İstiklal Mah.Sabit Arli Cd. No. 63/A",
+      "address": "Cumhuriyet Mah. Sabit Arli Cad. No:22/C",
       "phone": {
-        "tel": "+902325722697",
-        "label": "0232 572 26 97"
+        "tel": "+902325723242",
+        "label": "0232 572 32 42"
       },
-      "lat": 38.231601,
-      "lng": 28.207382,
+      "lat": 38.231042,
+      "lng": 28.205021,
       "ilceler": [
         "Kiraz"
       ]
     },
     {
-      "name": "Alis Eczanesi",
+      "name": "Enis Özkan Eczanesi",
       "region": "Alsancak",
       "note": null,
-      "address": "Mimar Sinan Mah.1394 Sokak No:16/A Alsancak",
+      "address": "Mimar Sinan Mah. Mimar Sinan Cad. No:25/A",
       "phone": {
-        "tel": "+902324646065",
-        "label": "0232 464 60 65"
+        "tel": "+902324217979",
+        "label": "0232 421 79 79"
       },
-      "lat": 38.432594,
-      "lng": 27.148028,
+      "lat": 38.431124,
+      "lng": 27.149891,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Aktuğ Eczanesi",
+      "name": "Gamze Eczanesi",
       "region": "Alsancak-Basmane",
       "note": null,
-      "address": "İsmet Kaptan Mah. Fevzipaşa Bulvari No:151/B",
+      "address": "Fevzipasa Bulvari No:12/A Konak",
       "phone": {
-        "tel": "+902324899969",
-        "label": "0232 489 99 69"
+        "tel": "+902324414636",
+        "label": "0232 441 46 36"
       },
-      "lat": 38.422616,
-      "lng": 27.141522,
+      "lat": 38.422343,
+      "lng": 27.132336,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Ece Eren Eczanesi",
+      "name": "Nazilli Eczanesi",
       "region": "Eşrefpaşa",
       "note": null,
-      "address": "Kocatepe Mah. Eşrefpaşa Cad. No:387",
+      "address": "Esrefpasa Cad.No.364/A",
       "phone": {
-        "tel": "+902322610620",
-        "label": "0232 261 06 20"
+        "tel": "+902322503284",
+        "label": "0232 250 32 84"
       },
-      "lat": 38.405675,
-      "lng": 27.128712,
+      "lat": 38.405176,
+      "lng": 27.128534,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Dogangün Eczanesi",
+      "name": "Şen Eczanesi",
       "region": "Gültepe",
       "note": "Saat 24:00 sonrası: Yenişehir bölgesindeki eczane",
-      "address": "Zeybek Mah. Gazipasa Cad. No:129/C Gültepe",
+      "address": "Adalet Cd. No:41/B",
       "phone": {
-        "tel": "+902324572550",
-        "label": "0232 457 25 50"
+        "tel": "+902324333352",
+        "label": "0232 433 33 52"
       },
-      "lat": 38.414806,
-      "lng": 27.173618,
+      "lat": 38.408659,
+      "lng": 27.172542,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Mert Avci Eczanesi",
+      "name": "Ay Eczanesi",
       "region": "Hatay",
       "note": null,
-      "address": "Üçkuyular Mah. İnönü Cad. No:879/A",
+      "address": "Çankaya Mah. İnönü Cad. No:344/C",
       "phone": {
-        "tel": "+902329999632",
-        "label": "0232 999 96 32"
+        "tel": "+902322437284",
+        "label": "0232 243 72 84"
       },
-      "lat": 38.396382,
-      "lng": 27.071554,
+      "lat": 38.401775,
+      "lng": 27.101709,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Cansu Eczanesi",
+      "name": "Fulya Eczanesi",
       "region": "Mithatpaşa",
       "note": null,
-      "address": "Göztepe Mah. Mithatpaşa Cad. No:877/D",
+      "address": "Güzelyali Mah. Mithatpaşa Cad. No:1032/B",
       "phone": {
-        "tel": "+902322858775",
-        "label": "0232 285 87 75"
+        "tel": "+902322854527",
+        "label": "0232 285 45 27"
       },
-      "lat": 38.398372,
-      "lng": 27.090385,
+      "lat": 38.397709,
+      "lng": 27.086792,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Çabukoglu Eczanesi",
+      "name": "Ödemis Eczanesi",
       "region": "Üçyol",
       "note": null,
-      "address": "İnönü Cad. Altintas Mah. No:76/C Konak",
+      "address": "İnönü Cad.No:10/A",
       "phone": {
-        "tel": "+902322620321",
-        "label": "0232 262 03 21"
+        "tel": "+902322275779",
+        "label": "0232 227 57 79"
       },
-      "lat": 38.408046,
-      "lng": 27.125454,
+      "lat": 38.410166,
+      "lng": 27.127723,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Yeni Kartal Eczanesi",
+      "name": "Nefes Eczanesi",
       "region": "Yenişehir",
       "note": null,
-      "address": "1140 Sok.No:12/G Zeytinlik",
+      "address": "Yenişehir Mah. Gaziler Cad. No:341/B",
       "phone": {
-        "tel": "+902324570040",
-        "label": "0232 457 00 40"
+        "tel": "+902324579637",
+        "label": "0232 457 96 37"
       },
-      "lat": 38.419099,
-      "lng": 27.159744,
+      "lat": 38.424391,
+      "lng": 27.167213,
       "ilceler": [
         "Konak"
       ]
     },
     {
-      "name": "Ünal Eczanesi",
-      "region": "Gümüldür-Özdere",
-      "note": null,
-      "address": "29 Ekim Cad.577/D Özdere",
-      "phone": {
-        "tel": "+902327987374",
-        "label": "0232 798 73 74"
-      },
-      "lat": 38.049856,
-      "lng": 27.055455,
-      "ilceler": [
-        "Menderes"
-      ]
-    },
-    {
-      "name": "Cem Eczanesi",
+      "name": "Özgüler Eczanesi",
       "region": "Menderes",
       "note": null,
-      "address": "Kemalpaşa Mah. Atatürk Cad. No:94/3-A",
+      "address": "Kasimpaşa Mh. Atatürk Cad. No:91-93b",
       "phone": {
-        "tel": "+902327822200",
-        "label": "0232 782 22 00"
+        "tel": "+902327824041",
+        "label": "0232 782 40 41"
       },
-      "lat": 38.257199,
-      "lng": 27.130994,
+      "lat": 38.256825,
+      "lng": 27.130668,
       "ilceler": [
         "Menderes"
       ]
     },
     {
-      "name": "İsik Eczanesi",
+      "name": "Emiralem Eczanesi",
       "region": "Menemen",
       "note": null,
-      "address": "Kasimpasa Mah.Atatürk Cad. No:6",
+      "address": "Esatpasa Mah.Atatürk Cad.No:144 Menemen/İzmir",
       "phone": {
-        "tel": "+902328320967",
-        "label": "0232 832 09 67"
+        "tel": "+902328321433",
+        "label": "0232 832 14 33"
       },
-      "lat": 38.609309,
-      "lng": 27.070864,
+      "lat": 38.602631,
+      "lng": 27.074714,
       "ilceler": [
         "Menemen"
       ]
     },
     {
-      "name": "Gülin Eczanesi",
+      "name": "Akman Eczanesi",
       "region": "Menemen 2",
       "note": "Saat 24:00’e kadar açık",
-      "address": "30 Ağustos Mah. 7122 Sok. A Blok No:7/Al",
+      "address": "Ulus Mah. 7503 Sok. No:11/A",
       "phone": {
-        "tel": "+902328383525",
-        "label": "0232 838 35 25"
+        "tel": "+902321708918",
+        "label": "0232 170 89 18"
       },
-      "lat": 38.55627,
-      "lng": 27.049349,
+      "lat": 38.576752,
+      "lng": 27.066492,
       "ilceler": [
         "Menemen"
       ]
     },
     {
-      "name": "Sezer Eczanesi",
+      "name": "Tüzün Eczanesi",
       "region": "Narlıdere",
       "note": null,
-      "address": "Açelya Sok.1/1a",
+      "address": "Yenikale Mah. Mithatpaşa Cad. No:108/B",
       "phone": {
-        "tel": "+902322386957",
-        "label": "0232 238 69 57"
+        "tel": "+902322383021",
+        "label": "0232 238 30 21"
       },
-      "lat": 38.395455,
-      "lng": 26.992003,
+      "lat": 38.394162,
+      "lng": 27.014041,
       "ilceler": [
         "Narlıdere"
       ]
     },
     {
-      "name": "Saray Eczanesi",
+      "name": "Çakar Eczanesi",
       "region": "Ödemiş",
       "note": null,
-      "address": "Zafer Mh. Ortaç Sk. No:8/Ba",
+      "address": "Akincilar Mah.Hürriyet Cd.No:28/1-D",
       "phone": {
-        "tel": "+902325453391",
-        "label": "0232 545 33 91"
+        "tel": "+902325444792",
+        "label": "0232 544 47 92"
       },
-      "lat": 38.231802,
-      "lng": 27.986065,
+      "lat": 38.229303,
+      "lng": 27.972543,
       "ilceler": [
         "Ödemiş"
       ]
     },
     {
-      "name": "Hisar Eczanesi",
+      "name": "Şanli Eczanesi",
+      "region": "Gümüldür-Özdere",
+      "note": null,
+      "address": "Gümüldür Fevzi Çakmak Mh. Gazi Mustafa Kemal Paşa Blv.146/C",
+      "phone": {
+        "tel": "+902327974363",
+        "label": "0232 797 43 63"
+      },
+      "lat": 38.072965,
+      "lng": 27.017854,
+      "ilceler": [
+        "Seferihisar"
+      ]
+    },
+    {
+      "name": "Mandarin Eczanesi",
       "region": "Seferihisar",
       "note": null,
-      "address": "Turabiye Mah. Beyler Cad. No:8/A",
+      "address": "Hidirlik Mah. İnönü Cad. No:3/A",
       "phone": {
-        "tel": "+902322500041",
-        "label": "0232 250 00 41"
+        "tel": "+902320256149",
+        "label": "0232 025 61 49"
       },
-      "lat": 38.197518,
-      "lng": 26.846551,
+      "lat": 38.193817,
+      "lng": 26.838472,
       "ilceler": [
         "Seferihisar"
       ]
     },
     {
-      "name": "Siğacik Ata Eczanesi",
+      "name": "Teos Eczanesi",
       "region": "Seferihisar-Sığacık Bölgesi",
       "note": null,
-      "address": "Siğacik Mah. Akkum Cad. No:9/E",
+      "address": "Sigacik Mah. Akkum Cad No 35/A",
       "phone": {
-        "tel": "+902327433500",
-        "label": "0232 743 35 00"
+        "tel": "+902323939831",
+        "label": "0232 393 98 31"
       },
-      "lat": 38.192572,
-      "lng": 26.785809,
+      "lat": 38.19121,
+      "lng": 26.784998,
       "ilceler": [
         "Seferihisar"
       ]
     },
     {
-      "name": "Basaran Eczanesi",
+      "name": "Yeni Nergiz Eczanesi",
       "region": "Selçuk",
       "note": null,
-      "address": "Atatürk Mah. 1006 Sokak No:5/A",
+      "address": "Zafer Mah.3034 Sok.No:2/10",
       "phone": {
-        "tel": "+902328922076",
-        "label": "0232 892 20 76"
+        "tel": "+902328927323",
+        "label": "0232 892 73 23"
       },
-      "lat": 37.949916,
-      "lng": 27.371211,
+      "lat": 37.957433,
+      "lng": 27.373214,
       "ilceler": [
         "Selçuk"
       ]
     },
     {
-      "name": "Hilal Eczanesi",
+      "name": "Doğa Eczanesi",
       "region": "Tire",
       "note": null,
-      "address": "Yeni Mahallesi Gümüşpala Cd.51/A",
+      "address": "Turan Mah. Beylerderesi Cad. No:2(Kesikbaş Mevkii Yeni İlçe Sağlik Binası Yani )",
       "phone": {
-        "tel": "+902325125773",
-        "label": "0232 512 57 73"
+        "tel": "+902325111235",
+        "label": "0232 511 12 35"
       },
-      "lat": 38.087473,
-      "lng": 27.735017,
+      "lat": 38.084322,
+      "lng": 27.722947,
       "ilceler": [
         "Tire"
       ]
     },
     {
-      "name": "Arti Eczanesi",
+      "name": "Bizim Eczanesi",
       "region": "Ayrancılar",
       "note": null,
-      "address": "İnönü Mah. 129 Sokak. No:6/A",
+      "address": "Ayrancilar Mah. 83 Sok. No:18/B",
       "phone": {
-        "tel": "+902328548088",
-        "label": "0232 854 80 88"
+        "tel": "+902328548448",
+        "label": "0232 854 84 48"
       },
-      "lat": 38.237697,
-      "lng": 27.279912,
+      "lat": 38.243203,
+      "lng": 27.27676,
       "ilceler": [
         "Torbalı"
       ]
     },
     {
-      "name": "Özgür Eczanesi",
+      "name": "Büyük Eczanesi",
       "region": "Torbalı",
       "note": null,
-      "address": "Hükümet Cad. No:6",
+      "address": "Yedi Eylül Mh. 5546 Sk. No:4",
       "phone": {
-        "tel": "+902328561284",
-        "label": "0232 856 12 84"
+        "tel": "+902328532068",
+        "label": "0232 853 20 68"
       },
-      "lat": 38.15057,
-      "lng": 27.360725,
+      "lat": 38.177022,
+      "lng": 27.358136,
       "ilceler": [
         "Torbalı"
       ]
     },
     {
-      "name": "Deva Kent Eczanesi",
+      "name": "Berfin Sude Eczanesi",
       "region": "Torbalı",
       "note": null,
-      "address": "Torbali Ertuğrul Mahallesi 3117 Sokak No:2/A",
+      "address": "Tepeköy Mah. 4527 Sok. No:13/A",
       "phone": {
-        "tel": "+902328555566",
-        "label": "0232 855 55 66"
+        "tel": "+902322338782",
+        "label": "0232 233 87 82"
       },
-      "lat": 38.159217,
-      "lng": 27.360592,
+      "lat": 38.147624,
+      "lng": 27.363539,
       "ilceler": [
         "Torbalı"
       ]
     },
     {
-      "name": "Ege Deniz Eczanesi",
+      "name": "Günenç Eczanesi",
       "region": "Urla 1",
       "note": null,
-      "address": "Yelalti Mah.75.Yil Cumhuriyet Cad.No:24",
+      "address": "Camiatik Mh.Zafer Cd.No.13",
       "phone": {
-        "tel": "+902327545266",
-        "label": "0232 754 52 66"
+        "tel": "+902327544999",
+        "label": "0232 754 49 99"
       },
-      "lat": 38.323821,
-      "lng": 26.768333,
+      "lat": 38.322595,
+      "lng": 26.766954,
       "ilceler": [
         "Urla"
       ]
     },
     {
-      "name": "Topkaya Eczanesi",
+      "name": "İlke Eczanesi",
       "region": "Urla 2",
       "note": null,
-      "address": "Mithatpasa Cad. 118/B İskele",
+      "address": "Atatürk Mah. M.Fevzi Çakmak Cad. No:292/B",
       "phone": {
-        "tel": "+902327522673",
-        "label": "0232 752 26 73"
+        "tel": "+902327522728",
+        "label": "0232 752 27 28"
       },
-      "lat": 38.362833,
-      "lng": 26.772096,
+      "lat": 38.361683,
+      "lng": 26.778074,
       "ilceler": [
         "Urla"
       ]
     },
     {
-      "name": "Zeytinalanı Eczanesi",
+      "name": "Hayati Bey Eczanesi",
       "region": "Zeytinalanı",
       "note": null,
-      "address": "İsmet İnönü Cad.No:4/2 Zeytinalani Mah.",
+      "address": "Mareşal Fevzi Çakmak Mah. İsmet İnönü Bulv. No:13/A",
       "phone": {
-        "tel": "+902327664043",
-        "label": "0232 766 40 43"
+        "tel": "+902327663005",
+        "label": "0232 766 30 05"
       },
-      "lat": 38.368004,
-      "lng": 26.836762,
+      "lat": 38.367147,
+      "lng": 26.836871,
       "ilceler": [
         "Urla"
       ]
