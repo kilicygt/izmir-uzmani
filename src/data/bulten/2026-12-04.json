@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:18:41.786Z",
+  "weather": {
+    "code": 3,
+    "max": 13,
+    "min": 6,
+    "rain": 0,
+    "wind": 19
+  },
+  "izbb": [],
+  "eshot": [
+    {
+      "title": "Karaya durağımıza alternatif geçici durak tesisi",
+      "lines": [
+        "229",
+        "322",
+        "327",
+        "423",
+        "428",
+        "429",
+        "442",
+        "443",
+        "445",
+        "446",
+        "447",
+        "547",
+        "595",
+        "777",
+        "820",
+        "827"
+      ],
+      "start": "2026-12-03",
+      "end": "2027-04-23",
+      "isNew": true
+    },
+    {
+      "title": "Anadolu aöf aralık 2026 412 hat duyurusu",
+      "lines": [
+        "171",
+        "277",
+        "290",
+        "304",
+        "353",
+        "390",
+        "412",
+        "465",
+        "470",
+        "471",
+        "472",
+        "476",
+        "490",
+        "515",
+        "676",
+        "690",
+        "878"
+      ],
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "isNew": true
+    },
+    {
+      "title": "Anadolu üniversitesi aöf sınavları aralık 2026",
+      "lines": [
+        "290",
+        "390",
+        "412",
+        "690"
+      ],
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "isNew": true
+    },
+    {
+      "title": "Gümrük hatlarının hizmete açılması",
+      "lines": [
+        "34",
+        "39",
+        "41",
+        "42",
+        "44",
+        "45",
+        "46",
+        "234"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "isNew": false
+    },
+    {
+      "title": "20.ttı uluslararası turizm ticaret fuar ve kongresi",
+      "lines": [
+        "92",
+        "610",
+        "650"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "isNew": false
+    },
+    {
+      "title": "İzsu gazi osman paşa blv. 1. etap çalışması",
+      "lines": [
+        "470",
+        "680",
+        "681",
+        "691",
+        "811",
+        "910",
+        "940",
+        "950"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "738 geçici durak kaybı",
+      "lines": [
+        "738"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-04",
+      "isNew": false
+    },
+    {
+      "title": "Çankaya durağının geçici olarak hizmet dışı kalması",
+      "lines": [
+        "470",
+        "680",
+        "681",
+        "691",
+        "811",
+        "910",
+        "940",
+        "950"
+      ],
+      "start": "2026-11-28",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Güncelleme: konak, umurbey mahallesi, 1525 sokak izsu çalışması",
+      "lines": [
+        "253"
+      ],
+      "start": "2026-11-27",
+      "end": "2027-01-29",
+      "isNew": false
+    },
+    {
+      "title": "Gaziosman paşa ve gazi bulvarı kesişim izsu çalışması",
+      "lines": [
+        "470",
+        "680",
+        "681",
+        "691",
+        "910",
+        "940",
+        "950"
+      ],
+      "start": "2026-11-27",
+      "end": "2026-12-07",
+      "isNew": false
+    },
+    {
+      "title": "810 No.lu hatlarımızda geçici güzergah değişikliği",
+      "lines": [
+        "810"
+      ],
+      "start": "2026-11-27",
+      "end": "2026-12-08",
+      "isNew": false
+    },
+    {
+      "title": "Asfalt serim çalışmaları nedeniyle 34 No.lu hattımızda geçici güzergah değişikliği",
+      "lines": [
+        "34"
+      ],
+      "start": "2026-11-24",
+      "end": "2026-12-06",
+      "isNew": false
+    },
+    {
+      "title": "838 No.lu hattımızda geçici güzergah değişikliği",
+      "lines": [
+        "838"
+      ],
+      "start": "2026-11-24",
+      "end": "2026-12-06",
+      "isNew": false
+    },
+    {
+      "title": "Gümrük hatları izsu çalışması",
+      "lines": [
+        "34",
+        "39",
+        "41",
+        "42",
+        "44",
+        "45",
+        "46",
+        "234"
+      ],
+      "start": "2026-11-21",
+      "end": "2027-01-10",
+      "isNew": false
+    },
+    {
+      "title": "817 No.lu hat geçici güzergah değişikliği",
+      "lines": [
+        "817"
+      ],
+      "start": "2026-11-21",
+      "end": "2026-12-05",
+      "isNew": false
+    },
+    {
+      "title": "648 No.lu hatta geçici güzergah değişikliği duyurusu",
+      "lines": [
+        "648"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-12-11",
+      "isNew": false
+    },
+    {
+      "title": "Gaziemir kavşak çalışması (73+80 sk.)",
+      "lines": [
+        "491",
+        "828"
+      ],
+      "start": "2026-11-11",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Çayırlı (16061 ıd.li) durağın geçıcı olarak hızmet dışı kalması",
+      "lines": [
+        "743"
+      ],
+      "start": "2026-11-05",
+      "end": "2026-12-07",
+      "isNew": false
+    },
+    {
+      "title": "989 No.lu orhanlı - seferihisar hattında geçici güzergah değişikliği",
+      "lines": [
+        "989"
+      ],
+      "start": "2026-11-04",
+      "end": "2026-12-07",
+      "isNew": false
+    },
+    {
+      "title": "Bayraklı ilçesi, 1637/17 sokak ve 1615/7 sokaklarda yol yüzeyindeki deformasyon nedeniyle 503 ve 513 nolu hatlarımızda geçici güzergâh değişikliğine gidilmiştir.",
+      "lines": [
+        "503",
+        "513"
+      ],
+      "start": "2026-11-02",
+      "end": "2026-12-06",
+      "isNew": false
+    },
+    {
+      "title": "651 No.lu hat geçici güzergah değişikliği",
+      "lines": [
+        "651"
+      ],
+      "start": "2026-10-23",
+      "end": "2027-01-01",
+      "isNew": false
+    },
+    {
+      "title": "41-42-46 ve 475 No.lu hatlarımızda geçici güzergah değişiklikleri",
+      "lines": [
+        "41",
+        "42",
+        "46",
+        "475"
+      ],
+      "start": "2026-10-22",
+      "end": "2026-12-14",
+      "isNew": false
+    },
+    {
+      "title": "78-137-537 geçici güzergah değişikliği",
+      "lines": [
+        "78",
+        "137",
+        "537"
+      ],
+      "start": "2026-10-19",
+      "end": "2026-12-07",
+      "isNew": false
+    },
+    {
+      "title": "801 No.lu hattın geçici güzergah değişikliği",
+      "lines": [
+        "801"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-12-06",
+      "isNew": false
+    },
+    {
+      "title": "177 No.lu hattımızda geçici güzergah değişikliği",
+      "lines": [
+        "177"
+      ],
+      "start": "2026-09-14",
+      "end": "2027-01-31",
+      "isNew": false
+    },
+    {
+      "title": "829 No.lu hattımızın geçicı güzergahında yenı bır düzenleme yapılacaktır.",
+      "lines": [
+        "829"
+      ],
+      "start": "2026-08-13",
+      "end": "2027-01-28",
+      "isNew": false
+    },
+    {
+      "title": "31192 ıd mustafa kemal lisesı durağı geçici olarak hizmet dışı kalması hakkında",
+      "lines": [
+        "249",
+        "498",
+        "570"
+      ],
+      "start": "2026-08-07",
+      "end": "2027-12-10",
+      "isNew": false
+    },
+    {
+      "title": "829 No.lu hat geçici güzergah değişikliği",
+      "lines": [
+        "829"
+      ],
+      "start": "2026-07-24",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "889 No.lu hat geçici güzergah değişiklik duyurusu",
+      "lines": [
+        "889"
+      ],
+      "start": "2026-06-04",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Yağışlı havalarda geçerli olmak üzere, izmir bayraklı şehir hastanesi yerleşkesi içerisinde bulunan taşıt yollarının fiziki durumunun trafik güvenliği açısından risk oluşturması nedeniyle, hastane içerisinde hizmet veren hatlarımız üst kotta bulunan poliklinik 1 girişine yakın konumda geçici duraktan hizmet verecek olup, poliklinik 1 ve poliklinik 2 durakları kullanılmayacaktır.",
+      "lines": [
+        "399",
+        "532",
+        "533",
+        "534",
+        "535",
+        "536",
+        "537",
+        "598"
+      ],
+      "start": "2026-04-29",
+      "end": "2035-04-29",
+      "isNew": false
+    },
+    {
+      "title": "İzsu - ozan abay caddesi - 1. etap altyapı çalışması",
+      "lines": [
+        "328",
+        "338",
+        "359",
+        "539"
+      ],
+      "start": "2026-04-24",
+      "end": "2026-12-18",
+      "isNew": false
+    },
+    {
+      "title": "10814 ıd No.lu ayrancılar un fabrikası durağının geçici olarak hizmet dışı kalması",
+      "lines": [
+        "697",
+        "701",
+        "712",
+        "806",
+        "858"
+      ],
+      "start": "2025-10-27",
+      "end": "2027-01-01",
+      "isNew": false
+    },
+    {
+      "title": "Kent meydanı ve otopark projesi kapsamında geçici güzergah değişiklikleri",
+      "lines": [
+        "701",
+        "712",
+        "713",
+        "714",
+        "719",
+        "721",
+        "722",
+        "724",
+        "727",
+        "763",
+        "770",
+        "780",
+        "781",
+        "782",
+        "783",
+        "784",
+        "785",
+        "786",
+        "795",
+        "798"
+      ],
+      "start": "2023-09-06",
+      "end": "2027-03-01",
+      "isNew": false
+    },
+    {
+      "title": "Seferihisar ilçesi, doğanbey mevkiinde tsk tarafından yıl içerisinde planlı ya da plansız icra edilen tatbikatlar nedeni ile 986 ve 987 No.lu hatlarımızın güzergahlarında değişikliklere gidilmektedir.",
+      "lines": [
+        "986",
+        "987"
+      ],
+      "start": "2021-10-28",
+      "end": "2032-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Seferihisar tsk tatbikatları nedeni ile güzergah değişikliği",
+      "lines": [
+        "986",
+        "987"
+      ],
+      "start": "2021-10-28",
+      "end": "2032-12-31",
+      "isNew": false
+    }
+  ],
+  "izdeniz": [],
+  "events": [
+    {
+      "title": "3. Uluslararası Seramiğin Genç İzleri Seramik Yarışması Sergisi",
+      "slug": "3-uluslararasi-seramigin-genc-izleri-seramik-yarismasi-sergisi-725f53",
+      "category": "Sergi",
+      "start": "2026-12-04T15:00:00+03:00",
+      "venue": "Ahmed Adnan Saygun Sanat Merkezi Üst Kat Doğu ve Batı Galeri",
+      "image": "/images/etkinlikler/otomatik/725f5367-1f848952.webp",
+      "free": false
+    },
+    {
+      "title": "Yeni Yıl Festivali Sahne Programı",
+      "slug": "yeni-yil-festivali-sahne-programi-204223",
+      "category": "Konser",
+      "start": "2026-12-04T17:30:00+03:00",
+      "venue": null,
+      "image": "/images/etkinlikler/otomatik/20422391-33745687.webp",
+      "free": false
+    },
+    {
+      "title": "Yenilmez",
+      "slug": "yenilmez-fb0091",
+      "category": "Tiyatro",
+      "start": "2026-12-04T20:00:00+03:00",
+      "venue": "İzBBŞT İsmet İnönü Sahnesi",
+      "image": "/images/etkinlikler/otomatik/fb0091a8-90eeb009.webp",
+      "free": false
+    }
+  ]
+}
