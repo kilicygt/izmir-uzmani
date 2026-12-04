@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T05:52:25.918Z",
+  "fetchedAt": "2026-12-04T15:57:07.763Z",
   "dutyStart": "2026-12-04T08:00:00",
   "source": "https://openapi.izmir.bel.tr/api/ibb/nobetcieczaneler",
   "pharmacies": [
@@ -687,8 +687,8 @@
       "note": null,
       "address": "Zübeyde Hanim Mah. 7532 Sok. No:161/C",
       "phone": {
-        "tel": "+902329998981",
-        "label": "0232 999 89 81"
+        "tel": "+902329232300",
+        "label": "0232 923 23 00"
       },
       "lat": 38.489811,
       "lng": 27.107774,
