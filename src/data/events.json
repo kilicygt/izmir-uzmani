@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T02:31:31.865Z",
+  "fetchedAt": "2026-12-04T04:27:42.704Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2570,7 +2570,7 @@
       "category": "Konser",
       "organizer": "Kültür ve Sanat Şube Müdürlüğü",
       "ageLimit": 2,
-      "admission": null,
+      "admission": "paid",
       "image": "/images/etkinlikler/otomatik/779701f4-c8971bed.webp",
       "summary": [
         "Polonyalı flüt sanatçısı Zofia Neugebauer, kendine özgü yorumu ve müzikal ifade gücüyle İzmir Oda Orkestrası’nın konuğu oluyor. Deniz Toygür liderliğindeki orkestramız, C. P. E. Bach’ın Re minör Flüt Konçertosu’nu seslendirecek."
@@ -2583,7 +2583,7 @@
         {
           "start": "2026-12-16T20:00:00+03:00",
           "end": "2026-12-16T22:00:00+03:00",
-          "venue": "Ahmed Adnan Saygun Sanat Merkezi"
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon"
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-oda-orkestras-konseri/779701f4-3496-455f-bfb5-bb5132982986",
@@ -2653,6 +2653,58 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/mazowsze-polonya-devlet-halk-sarkilari-ve-danslari-toplulugu/09946c80-8962-42ba-b236-fad87384b7a3",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "79b7f744-a6c5-4e0d-b06c-2e18095f99a6",
+      "slug": "hepimizin-oykusu-ayni-79b7f7",
+      "title": "Hepimizin Öyküsü Aynı",
+      "category": "Tiyatro",
+      "organizer": "Şehir Tiyatroları Şube Müdürlüğü",
+      "ageLimit": 8,
+      "admission": "paid",
+      "image": "/images/etkinlikler/otomatik/79b7f744-3da45165.webp",
+      "summary": [
+        "+16",
+        "Oyun küfür, argo kelimeler ve cinsel saldırı tasvirleri içermektedir!",
+        "Değişim",
+        "birlikte olur…",
+        "Tiyatro tarihinin en cesur kalemlerinden Franca Rame ve Dario Fo’nun birlikte kaleme aldığı Kadın Oyunları’ndan yola çıkarak hazırlanan Hepimizin Öyküsü Aynı, beş farklı kadın portresini bir araya getiriyor: Bir fahişenin varoluş mücadelesini, siyasi tutsaklığı ve tecridi, sömürü düzenini, öfkeyi ve isyanı; annelik, eş olmak ve çalışmak arasında sıkışan bir kadının hikâyesini anlatan beş farklı monolog, oyunda bir araya geliyor.",
+        "Hepimizin Öyküsü Aynı, İzBBŞT İsmet İnönü Sahnesi’nde…"
+      ],
+      "body": [
+        "Yazar: Franca Rame ve Dario Fo",
+        "Çeviren: Füsun Demirel",
+        "Yönetmen: Deniz Gürzumar",
+        "Sahne Tasarımı: Anıl Işık",
+        "Kostüm Tasarımı: Deniz Bilgili",
+        "Işık Tasarımı: Uğurcan Uslu",
+        "Müzik: Nadir Kaya",
+        "Koreograf: Sonay Eren",
+        "Dramaturg: Halil Ünsal",
+        "Yardımcı Yönetmen: Murat Sönmez Yönetmen Yardımcısı: Numan Aydın",
+        "Oyuncular: Buket Özkat, Ceren Demirel, Dalya Kilimci, Dine Altıok Işıl Keskin, Pelinsu Karayel",
+        "Teknik Sorumlu: Hayri Kurt",
+        "Sahne Amiri: Demet Bozkurt",
+        "Kondüvit: Bora Yücel",
+        "Işık Kumanda: Uğurcan Uslu, Cemal Baykal Sahne Makinisti: Erdal Karakaş",
+        "Sahne Aksesuvarcısı: Eylem Özdemir",
+        "Sahne Terzisi: Saadet Gökdemir Kokdaş Makyaj: Olcay Kankotan Murat",
+        "Görsel İletişim Tasarımı: Mahir Akkoyun Fotoğraf-Video: Aslıhan Güçlü, Serhan Çiner Basın-Yayın ve Halkla İlişkiler: Utkucan Akkaş, Mert Ersel Şahin Yayıma Hazırlayan: Suphi Öztaş"
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-17T20:00:00+03:00",
+          "end": "2026-12-17T21:30:00+03:00",
+          "venue": "İzBBŞT İsmet İnönü Sahnesi"
+        },
+        {
+          "start": "2026-12-18T20:00:00+03:00",
+          "end": "2026-12-18T21:30:00+03:00",
+          "venue": "İzBBŞT İsmet İnönü Sahnesi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/hepimizin-oykusu-ayn/79b7f744-a6c5-4e0d-b06c-2e18095f99a6",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
