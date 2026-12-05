@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-04T22:03:50.897Z",
+  "generatedAt": "2026-12-05T13:26:56.120Z",
   "weather": {
     "code": 3,
     "max": 13,
@@ -280,7 +280,7 @@
         "801"
       ],
       "start": "2026-10-01",
-      "end": "2026-12-06",
+      "end": "2026-12-31",
       "isNew": false
     },
     {
@@ -422,6 +422,15 @@
   ],
   "izdeniz": [],
   "events": [
+    {
+      "title": "İzmir Yeni Yıl Festivali",
+      "slug": "izmir-yeni-yil-festivali-65af2d",
+      "category": "Festival",
+      "start": "2026-12-05T14:30:00+03:00",
+      "venue": "Kültürpark",
+      "image": "/images/etkinlikler/otomatik/65af2dda-75e5f73b.webp",
+      "free": false
+    },
     {
       "title": "Yenilmez",
       "slug": "yenilmez-fb0091",
