@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T04:27:42.704Z",
+  "fetchedAt": "2026-12-05T12:07:41.043Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -1339,7 +1339,7 @@
       "organizer": "AASSM Şube Müdürlüğü",
       "ageLimit": null,
       "admission": null,
-      "image": "/images/etkinlikler/otomatik/9866a6fa-f2e60290.webp",
+      "image": "/images/etkinlikler/otomatik/9866a6fa-0436210d.webp",
       "summary": [],
       "body": [
         "Rotary Bölge 2440, İzmir Büyükşehir Belediyesi ve Dokuz Eylül Üniversitesi Devlet Konservatuvarı işbirliği ile düzenlenen Ulusal Genç Solist Yarışması, 3-6 Şubat 2027 tarihleri arasında Ahmed Adnan Saygun Sanat Merkezi'nde gerçekleştirilecek.",
@@ -1353,6 +1353,11 @@
         {
           "start": "2026-11-23T10:00:00+03:00",
           "end": "2026-12-21T17:30:00+03:00",
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi"
+        },
+        {
+          "start": "2027-02-06T15:00:00+03:00",
+          "end": "2027-02-06T21:30:00+03:00",
           "venue": "Ahmed Adnan Saygun Sanat Merkezi"
         }
       ],
@@ -2162,6 +2167,31 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "65af2dda-4593-43d6-8f98-27292fa5f498",
+      "slug": "izmir-yeni-yil-festivali-65af2d",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Festival",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/65af2dda-75e5f73b.webp",
+      "summary": [
+        "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor!",
+        "Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak.",
+        "Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-05T14:30:00+03:00",
+          "end": "2026-12-05T22:30:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/65af2dda-4593-43d6-8f98-27292fa5f498",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "f4e43878-fc61-4087-8146-3b675e6a70c6",
       "slug": "izbb-aliaga-turk-halk-muzigi-koro-konseri-f4e438",
       "title": "İzBB Aliağa Türk Halk Müziği Koro Konseri",
@@ -2702,6 +2732,11 @@
           "start": "2026-12-18T20:00:00+03:00",
           "end": "2026-12-18T21:30:00+03:00",
           "venue": "İzBBŞT İsmet İnönü Sahnesi"
+        },
+        {
+          "start": "2026-12-19T20:00:00+03:00",
+          "end": "2026-12-19T21:30:00+03:00",
+          "venue": "İzBBŞT İsmet İnönü Sahnesi"
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/hepimizin-oykusu-ayn/79b7f744-a6c5-4e0d-b06c-2e18095f99a6",
@@ -2873,7 +2908,7 @@
       "category": "Konser",
       "organizer": "AASSM Şube Müdürlüğü",
       "ageLimit": 5,
-      "admission": null,
+      "admission": "paid",
       "image": "/images/etkinlikler/otomatik/a5fa041b-040596cc.webp",
       "summary": [],
       "body": [
@@ -2887,7 +2922,7 @@
         {
           "start": "2026-12-28T20:00:00+03:00",
           "end": "2026-12-28T21:30:00+03:00",
-          "venue": "Ahmed Adnan Saygun Sanat Merkezi"
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon"
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aassm-18-yil-yeni-yil-konseri-luz-casal/a5fa041b-a9ba-45c0-97bf-936f795a443a",
