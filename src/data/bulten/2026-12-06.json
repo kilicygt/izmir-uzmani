@@ -1,12 +1,12 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T21:56:45.053Z",
+  "generatedAt": "2026-12-06T13:37:48.494Z",
   "weather": {
     "code": 61,
     "max": 9,
-    "min": 5,
-    "rain": 13,
-    "wind": 24
+    "min": 4,
+    "rain": 63,
+    "wind": 26
   },
   "izbb": [],
   "eshot": [
