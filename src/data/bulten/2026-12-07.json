@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T21:57:31.806Z",
+  "weather": {
+    "code": 2,
+    "max": 7,
+    "min": 1,
+    "rain": 0,
+    "wind": 19
+  },
+  "izbb": [],
+  "eshot": [
+    {
+      "title": "Karaya durağımıza alternatif geçici durak tesisi",
+      "lines": [
+        "229",
+        "322",
+        "327",
+        "423",
+        "428",
+        "429",
+        "442",
+        "443",
+        "445",
+        "446",
+        "447",
+        "547",
+        "595",
+        "777",
+        "820",
+        "827"
+      ],
+      "start": "2026-12-03",
+      "end": "2027-04-23",
+      "isNew": false
+    },
+    {
+      "title": "Gümrük hatlarının hizmete açılması",
+      "lines": [
+        "34",
+        "39",
+        "41",
+        "42",
+        "44",
+        "45",
+        "46",
+        "234"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "isNew": false
+    },
+    {
+      "title": "İzsu gazi osman paşa blv. 1. etap çalışması",
+      "lines": [
+        "470",
+        "680",
+        "681",
+        "691",
+        "811",
+        "910",
+        "940",
+        "950"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Çankaya durağının geçici olarak hizmet dışı kalması",
+      "lines": [
+        "470",
+        "680",
+        "681",
+        "691",
+        "811",
+        "910",
+        "940",
+        "950"
+      ],
+      "start": "2026-11-28",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Güncelleme: konak, umurbey mahallesi, 1525 sokak izsu çalışması",
+      "lines": [
+        "253"
+      ],
+      "start": "2026-11-27",
+      "end": "2027-01-29",
+      "isNew": false
+    },
+    {
+      "title": "810 No.lu hatlarımızda geçici güzergah değişikliği",
+      "lines": [
+        "810"
+      ],
+      "start": "2026-11-27",
+      "end": "2026-12-08",
+      "isNew": false
+    },
+    {
+      "title": "Gümrük hatları izsu çalışması",
+      "lines": [
+        "34",
+        "39",
+        "41",
+        "42",
+        "44",
+        "45",
+        "46",
+        "234"
+      ],
+      "start": "2026-11-21",
+      "end": "2027-01-10",
+      "isNew": false
+    },
+    {
+      "title": "648 No.lu hatta geçici güzergah değişikliği duyurusu",
+      "lines": [
+        "648"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-12-11",
+      "isNew": false
+    },
+    {
+      "title": "Gaziemir kavşak çalışması (73+80 sk.)",
+      "lines": [
+        "491",
+        "828"
+      ],
+      "start": "2026-11-11",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Bayraklı ilçesi, 1637/17 sokak ve 1615/7 sokaklarda yol yüzeyindeki deformasyon nedeniyle 503 ve 513 nolu hatlarımızda geçici güzergâh değişikliğine gidilmiştir.",
+      "lines": [
+        "503",
+        "513"
+      ],
+      "start": "2026-11-02",
+      "end": "2026-12-25",
+      "isNew": false
+    },
+    {
+      "title": "651 No.lu hat geçici güzergah değişikliği",
+      "lines": [
+        "651"
+      ],
+      "start": "2026-10-23",
+      "end": "2027-01-01",
+      "isNew": false
+    },
+    {
+      "title": "41-42-46 ve 475 No.lu hatlarımızda geçici güzergah değişiklikleri",
+      "lines": [
+        "41",
+        "42",
+        "46",
+        "475"
+      ],
+      "start": "2026-10-22",
+      "end": "2026-12-14",
+      "isNew": false
+    },
+    {
+      "title": "801 No.lu hattın geçici güzergah değişikliği",
+      "lines": [
+        "801"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "177 No.lu hattımızda geçici güzergah değişikliği",
+      "lines": [
+        "177"
+      ],
+      "start": "2026-09-14",
+      "end": "2027-01-31",
+      "isNew": false
+    },
+    {
+      "title": "829 No.lu hattımızın geçicı güzergahında yenı bır düzenleme yapılacaktır.",
+      "lines": [
+        "829"
+      ],
+      "start": "2026-08-13",
+      "end": "2027-01-28",
+      "isNew": false
+    },
+    {
+      "title": "31192 ıd mustafa kemal lisesı durağı geçici olarak hizmet dışı kalması hakkında",
+      "lines": [
+        "249",
+        "498",
+        "570"
+      ],
+      "start": "2026-08-07",
+      "end": "2027-12-10",
+      "isNew": false
+    },
+    {
+      "title": "829 No.lu hat geçici güzergah değişikliği",
+      "lines": [
+        "829"
+      ],
+      "start": "2026-07-24",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "889 No.lu hat geçici güzergah değişiklik duyurusu",
+      "lines": [
+        "889"
+      ],
+      "start": "2026-06-04",
+      "end": "2026-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Yağışlı havalarda geçerli olmak üzere, izmir bayraklı şehir hastanesi yerleşkesi içerisinde bulunan taşıt yollarının fiziki durumunun trafik güvenliği açısından risk oluşturması nedeniyle, hastane içerisinde hizmet veren hatlarımız üst kotta bulunan poliklinik 1 girişine yakın konumda geçici duraktan hizmet verecek olup, poliklinik 1 ve poliklinik 2 durakları kullanılmayacaktır.",
+      "lines": [
+        "399",
+        "532",
+        "533",
+        "534",
+        "535",
+        "536",
+        "537",
+        "598"
+      ],
+      "start": "2026-04-29",
+      "end": "2035-04-29",
+      "isNew": false
+    },
+    {
+      "title": "İzsu - ozan abay caddesi - 1. etap altyapı çalışması",
+      "lines": [
+        "328",
+        "338",
+        "359",
+        "539"
+      ],
+      "start": "2026-04-24",
+      "end": "2026-12-18",
+      "isNew": false
+    },
+    {
+      "title": "10814 ıd No.lu ayrancılar un fabrikası durağının geçici olarak hizmet dışı kalması",
+      "lines": [
+        "697",
+        "701",
+        "712",
+        "806",
+        "858"
+      ],
+      "start": "2025-10-27",
+      "end": "2027-01-01",
+      "isNew": false
+    },
+    {
+      "title": "Kent meydanı ve otopark projesi kapsamında geçici güzergah değişiklikleri",
+      "lines": [
+        "701",
+        "712",
+        "713",
+        "714",
+        "719",
+        "721",
+        "722",
+        "724",
+        "727",
+        "763",
+        "770",
+        "780",
+        "781",
+        "782",
+        "783",
+        "784",
+        "785",
+        "786",
+        "795",
+        "798"
+      ],
+      "start": "2023-09-06",
+      "end": "2027-03-01",
+      "isNew": false
+    },
+    {
+      "title": "Seferihisar ilçesi, doğanbey mevkiinde tsk tarafından yıl içerisinde planlı ya da plansız icra edilen tatbikatlar nedeni ile 986 ve 987 No.lu hatlarımızın güzergahlarında değişikliklere gidilmektedir.",
+      "lines": [
+        "986",
+        "987"
+      ],
+      "start": "2021-10-28",
+      "end": "2032-12-31",
+      "isNew": false
+    },
+    {
+      "title": "Seferihisar tsk tatbikatları nedeni ile güzergah değişikliği",
+      "lines": [
+        "986",
+        "987"
+      ],
+      "start": "2021-10-28",
+      "end": "2032-12-31",
+      "isNew": false
+    }
+  ],
+  "izdeniz": [],
+  "events": [
+    {
+      "title": "Aziz Vukolos'ta Akustik Günler",
+      "slug": "aziz-vukolos-ta-akustik-gunler-59e145",
+      "category": "Konser",
+      "start": "2026-12-07T20:00:00+03:00",
+      "venue": "Aziz Vukolos Kilisesi Kültür Merkezi",
+      "image": "/images/etkinlikler/otomatik/59e145f0-b81f84ed.webp",
+      "free": false
+    },
+    {
+      "title": "İzmir Oda Orkestrası Konseri",
+      "slug": "izmir-oda-orkestrasi-konseri-4174cd",
+      "category": "Konser",
+      "start": "2026-12-07T20:00:00+03:00",
+      "venue": "Ahmed Adnan Saygun Sanat Merkezi",
+      "image": "/images/etkinlikler/otomatik/4174cd13-22139084.webp",
+      "free": false
+    }
+  ]
+}
