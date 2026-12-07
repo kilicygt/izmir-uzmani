@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T12:04:07.183Z",
+  "fetchedAt": "2026-12-07T13:40:37.408Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2215,6 +2215,31 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "25782640-df65-498c-b41c-84689627f27c",
+      "slug": "yeni-yil-festivali-sahne-programi-257826",
+      "title": "Yeni Yıl Festivali Sahne Programı",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/25782640-743e896c.webp",
+      "summary": [
+        "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor!",
+        "Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak.",
+        "Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-07T17:30:00+03:00",
+          "end": "2026-12-07T20:30:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeni-yl-festivali-sahne-program/25782640-df65-498c-b41c-84689627f27c",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "59e145f0-8377-49c8-af7d-cd34ba0d16e8",
       "slug": "aziz-vukolos-ta-akustik-gunler-59e145",
       "title": "Aziz Vukolos'ta Akustik Günler",
@@ -2497,6 +2522,29 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/bir-sehnaz-oyun-ordu-buyuksehir-belediyesi-karadeniz-tiyatrosu/7f67784a-771f-42d2-9fa9-6bb301396d8d",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "1ddfd58d-9dac-454a-a363-1dc3c310ae8e",
+      "slug": "hz-mevlana-yi-anma-etkinligi-1ddfd5",
+      "title": "Hz.Mevlana'yı Anma Etkinliği",
+      "category": "Diğer",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/1ddfd58d-659cd3ee.webp",
+      "summary": [
+        "İzmir Büyükşehir Belediyemiz tarafından, insanlığa sevgi, hoşgörü ve birlik çağrısıyla ışık tutan büyük mutasavvıf Hz. Mevlânâ'yı anmak amacıyla \"Şeb-i Arûs İzmir\" etkinliği düzenlenecektir. Hz. Mevlânâ'nın \"Gönül birliği dil birliğinden üstündür.\" veciz sözü ışığında hazırlanan bu özel anma programında; geleneksel sanatlarımızdan tasavvuf musikisine, Kur'an-ı Kerim tilavetinden sema gösterisine uzanan zengin bir içerik İzmirli sanatseverlerle buluşacaktır. Tüm Vatandaşlarımızı bekliyoruz."
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-13T18:00:00+03:00",
+          "end": "2026-12-13T21:00:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/hzmevlanay-anma-etkinligi/1ddfd58d-9dac-454a-a363-1dc3c310ae8e",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
@@ -2870,6 +2918,34 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-27-numaral-casus-dishonored/f64328d8-5998-4975-ba4c-83bf6580341f",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "b1029612-b9f5-48eb-86e8-0288fc62934b",
+      "slug": "izmir-oda-orkestrasi-yeni-yil-konseri-b10296",
+      "title": "İzmir Oda Orkestrası Yeni Yıl Konseri",
+      "category": "Konser",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 2,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/b1029612-65d8fff4.webp",
+      "summary": [
+        "İzmir Oda Orkestrası yılın son konserinde müziğin ritmi değişiyor!"
+      ],
+      "body": [
+        "26 Aralık akşamı, uluslararası sanatçılar Max Pollak ve Tolga Salman’ı sahnemizde ağırlayacak olmaktan büyük mutluluk duyuyoruz.",
+        "Max Pollak, beden perküsyonu performansıyla ritimleri beden hareketleri ve dansla buluşturacak. Tolga Salman ise bandoneonuyla gecenin tangolarına eşlik edecek.",
+        "Başkemancımız Deniz Toygür yönetimindeki orkestramız, Piazzolla tangolarının yanı sıra Grieg, Mozart ve Boccherini’nin eserlerinden seçmeler seslendirecek.",
+        "Biletler, kultursanat.izmir.bel.tr adresinden ve AASSM, İsmet İnönü Sanat Merkezi ile Konak Vapur İskelesi gişelerinden mesai saatleri içinde satın alınabilir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-26T20:00:00+03:00",
+          "end": "2026-12-26T22:00:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-oda-orkestras-yeni-yl-konseri/b1029612-b9f5-48eb-86e8-0288fc62934b",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
