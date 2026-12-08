@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T13:40:37.408Z",
+  "fetchedAt": "2026-12-08T14:35:20.200Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2167,6 +2167,29 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "5993fce8-6b3c-4359-a395-1c5528668ac3",
+      "slug": "izmir-yeni-yil-festivali-5993fc",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Festival",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/5993fce8-932f2462.webp",
+      "summary": [
+        "İzmir Büyükşehir Belediyesi tarafından düzenlenen Yeni Yıl Festivali kapsamında 4–31 Aralık tarihleri arasında Kültürpark'ta her gün sahne performansları ve müzik dinletileri gerçekleştirilecek. Festival süresince İzBB'nin müzik toplulukları, resital sanatçıları, çeşitli gruplar ve DJ performansları İzmirlilerle buluşacak. Hafta içi ve hafta sonu farklı saatlerde başlayan etkinliklerin yanı sıra 31 Aralık Perşembe günü 20.00–00.30 saatleri arasında Ersin Show ve sürpriz canlı performanslarla yeni yıla girilecek."
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-04T17:30:00+03:00",
+          "end": "2026-12-31T00:30:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/5993fce8-6b3c-4359-a395-1c5528668ac3",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "65af2dda-4593-43d6-8f98-27292fa5f498",
       "slug": "izmir-yeni-yil-festivali-65af2d",
       "title": "İzmir Yeni Yıl Festivali",
@@ -2298,6 +2321,55 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "e1c9c911-393e-4e88-91fd-676c39b7086f",
+      "slug": "izmir-yeni-yil-festivali-e1c9c9",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": "free",
+      "image": "/images/etkinlikler/otomatik/e1c9c911-d233a0ec.webp",
+      "summary": [
+        "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor!",
+        "Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak.",
+        "Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-08T17:30:00+03:00",
+          "end": "2026-12-08T20:30:00+03:00",
+          "venue": "Kültürpark Kaskatlı Havuz"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/e1c9c911-393e-4e88-91fd-676c39b7086f",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "7c78226f-5d51-45b9-a9c3-c4f773fc7251",
+      "slug": "izmir-yeni-yil-festivali-7c7822",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/7c78226f-26754842.webp",
+      "summary": [
+        "Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak.",
+        "Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-09T17:30:00+03:00",
+          "end": "2026-12-09T20:30:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/7c78226f-5d51-45b9-a9c3-c4f773fc7251",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "cc39399d-ccac-4b22-b77c-ea1b19f346f2",
       "slug": "yeniden-sinematek-sergi-elhamra-100-yasinda-1926-2026-cc3939",
       "title": "Yeniden Sinematek / Sergi: Elhamra 100 Yaşında 1926 – 2026",
@@ -2320,6 +2392,29 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-sergi-elhamra-100-yasnda-1926-2026/cc39399d-ccac-4b22-b77c-ea1b19f346f2",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "8b41d39a-3d1e-4fca-a34d-d9384db0156f",
+      "slug": "izmir-yeni-yil-festivali-8b41d3",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/8b41d39a-90dcf211.webp",
+      "summary": [
+        "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-10T17:30:00+03:00",
+          "end": "2026-12-10T20:30:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/8b41d39a-3d1e-4fca-a34d-d9384db0156f",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
@@ -2361,6 +2456,31 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-panel-elhamra-bir-asrlk-seyir-kulturu/abc5c539-9b88-425b-b292-248b1354ef2d",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "89050baf-d751-42a5-9a5f-51063b07c14d",
+      "slug": "yasakli-yurttasliktan-dunya-sairligine-nazim-hikmet-in-turkuleriyle-89050b",
+      "title": "Yasaklı Yurttaşlıktan Dünya Şairliğine Nazım Hikmet'in Türküleriyle",
+      "category": "Toplantı / Panel ",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/89050baf-ca3c5960.webp",
+      "summary": [
+        "10 Aralık 2026",
+        "YER: Atlas Pavyonu",
+        "SAAT: 19.00"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-10T19:00:00+03:00",
+          "end": "2026-12-10T21:00:00+03:00",
+          "venue": "Atlas Pavyonu"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yasakl-yurttaslktan-dunya-sairligine-nazm-hikmetin-turkuleriyle/89050baf-d751-42a5-9a5f-51063b07c14d",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
@@ -2881,6 +3001,43 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "6911bda2-0491-4bf3-a5e6-c84cd9572248",
+      "slug": "izmir-in-bilinmeyen-bir-gunu-fotograf-sergisi-6911bd",
+      "title": "''İzmir'in Bilinmeyen Bir Günü'' Fotoğraf Sergisi",
+      "category": "Sergi",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/6911bda2-aaa3cc91.webp",
+      "summary": [
+        "24 Aralık 2026 – 31 Ocak 2027",
+        "YER: Konak Metro Sanat Galerisi",
+        "SAAT: 16.00"
+      ],
+      "body": [
+        "İzmir’i geleceğe belgeleyerek bırakmak üzere yola çıkılan bu proje kapsamında, bugüne kadar gerçekleştirilen çalışmalardan farklı olarak, her bir sanatçı, içinde yaşadığı ve en iyi bildiği yaşam alanlarını kendi bakış açısıyla fotoğrafladı. Proje sürecinde, sanatçılar, yaşamın içinden sanata; sanatın içinden yaşama odaklandı. Sanatçılar, Shakespeare’in “Hissedemediğimiz bir şeyi anlatamayız” sözünden hareketle, mekânları, önce bizzat deneyimleyerek kavramaya ve ardından elde ettikleri görseller aracılığıyla sanatseverlere aktarmaya gayret ettiler. Zira sanat, ancak duyumsayarak içselleştirilen ve ifade edilmeye çalışılan değerlerden oluşmaktadır. Proje kapsamında her katılımcı kendi ikamet ettiği semt ya da ilçeyi fotoğrafladı. Ortaya çıkan fotoğraflar, sıradan gündelik durumlardan yaşam mücadelesi veren bireylere, mahallenin dokusunu oluşturan bireylerden dışarıdan gezinti amaçlı gelenlere kadar geniş bir yelpazeyi kapsadı. Semtlerin genel yaşam halleri, dört mevsim, doğal çevre ve bitki örtüsü, deniz ve kıyılar, yeşil alanlar ile parkların kullanım biçimleri, trafik, yollar ve kaldırımlar, kentte birlikte yaşadığımız evcil ve sokak hayvanları, estetik açıdan çirkinlikler ve güzellikler, tarihi yapılar ve modern mimari çalışmaların başlıca konu başlıkları arasında yer aldı. Bugünün İzmir’ini geleceğe aktarma gayretiyle, kentimizi önce daha yakından tanımak ve sonra da bilmeyenlere tanıtmak için fotoğraf sanatçıları İzmir’i adım adım dolaştı. Böylelikle kapsamlı bir İzmir panoraması ortaya çıktı.",
+        "Bu projede sanatçıların çalışma alanları 8 bölgeyle sınırlandırıldı. Bu bölgeler:",
+        "1. Çiğli, Bostanlı, Karşıyaka ve Bayraklı,",
+        "2. Bornova,",
+        "3. Buca ve Şirinyer,",
+        "4. Gaziemir,",
+        "5. Güzelbahçe,",
+        "6. Balçova ve Narlıdere,",
+        "7. Güzelyalı,",
+        "8. Alsancak",
+        "Bu çalışmada her sanatçı kendini en rahat hissettiği anlatım diliyle fotoğraflarını üretti. Sonuçta, karma bir yapıda, tam da şehrin çok kültürlü yapısına uygun bir fotoğraf projesi ortaya çıktı."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-24T16:00:00+03:00",
+          "end": "2027-01-31T17:00:00+03:00",
+          "venue": "Konak Metro Sanat Galerisi"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmirin-bilinmeyen-bir-gunu-fotograf-sergisi/6911bda2-0491-4bf3-a5e6-c84cd9572248",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "f64328d8-5998-4975-ba4c-83bf6580341f",
       "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-27-numarali-c-f64328",
       "title": "Yeniden Sinematek \"Elhamra Sineması 100 Yaşında 1926 - 2026\" / 27 Numaralı Casus - Dishonored",
@@ -2927,7 +3084,7 @@
       "category": "Konser",
       "organizer": "Kültür ve Sanat Şube Müdürlüğü",
       "ageLimit": 2,
-      "admission": null,
+      "admission": "paid",
       "image": "/images/etkinlikler/otomatik/b1029612-65d8fff4.webp",
       "summary": [
         "İzmir Oda Orkestrası yılın son konserinde müziğin ritmi değişiyor!"
@@ -2942,7 +3099,7 @@
         {
           "start": "2026-12-26T20:00:00+03:00",
           "end": "2026-12-26T22:00:00+03:00",
-          "venue": null
+          "venue": "Ahmed Adnan Saygun Sanat Merkezi Büyük Salon"
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-oda-orkestras-yeni-yl-konseri/b1029612-b9f5-48eb-86e8-0288fc62934b",
