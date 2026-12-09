@@ -1,15 +1,35 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T00:50:26.767Z",
+  "generatedAt": "2026-12-09T17:59:05.539Z",
   "weather": {
     "code": 3,
-    "max": 11,
+    "max": 10,
     "min": -2,
     "rain": 0,
-    "wind": 5
+    "wind": 6
   },
   "izbb": [],
   "eshot": [
+    {
+      "title": "İzmirgaz karakuyu (mustafa kemal atatürk cd.)",
+      "lines": [
+        "721",
+        "763",
+        "785"
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-14",
+      "isNew": true
+    },
+    {
+      "title": "738 No.lu hat yenikent asfalt serım",
+      "lines": [
+        "738"
+      ],
+      "start": "2026-12-09",
+      "end": "2026-12-16",
+      "isNew": true
+    },
     {
       "title": "Ferahlı mahallesi 3513 sokak asfalt serim çalışmaları",
       "lines": [
