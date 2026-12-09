@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T14:35:20.200Z",
+  "fetchedAt": "2026-12-09T16:55:21.266Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2132,7 +2132,7 @@
       "id": "20422391-0fd0-44fe-be03-e7b4e86d19a7",
       "slug": "yeni-yil-festivali-sahne-programi-204223",
       "title": "Yeni Yıl Festivali Sahne Programı",
-      "category": "Konser",
+      "category": "Festival",
       "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
       "ageLimit": null,
       "admission": null,
@@ -2645,6 +2645,75 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "7b42fafd-c9e0-4027-88f4-29bf0bbcc22d",
+      "slug": "izmir-yeni-yil-festivali-7b42fa",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/7b42fafd-6da66843.webp",
+      "summary": [
+        "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-11T17:30:00+03:00",
+          "end": "2026-12-11T22:30:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/7b42fafd-c9e0-4027-88f4-29bf0bbcc22d",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "d7c46d51-8a15-44f0-9b7e-7d170ccc5522",
+      "slug": "izmir-yeni-yil-festivali-d7c46d",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/d7c46d51-bdf79391.webp",
+      "summary": [
+        "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-12T15:00:00+03:00",
+          "end": "2026-12-12T22:30:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/d7c46d51-8a15-44f0-9b7e-7d170ccc5522",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "cde5f63d-b25c-4b1a-a861-4a6c56e75ceb",
+      "slug": "izmir-yeni-yil-festivali-cde5f6",
+      "title": "İzmir Yeni Yıl Festivali",
+      "category": "Konser",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/cde5f63d-fbbb8aef.webp",
+      "summary": [
+        "Yeni yıl heyecanı İzmir'de müzikle yaşanıyor! Yeni Yıl Festivali'nin önümüzdeki günlerinde Ana Sahne'de birbirinden keyifli performanslar olacak. Bu coşkuyu birlikte yaşamak ve festivalin tadını çıkarmak için İzmirlileri Kültürpark'a bekliyoruz!"
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-13T15:00:00+03:00",
+          "end": "2026-12-13T21:00:00+03:00",
+          "venue": "Kültürpark"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-yeni-yl-festivali/cde5f63d-b25c-4b1a-a861-4a6c56e75ceb",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "1ddfd58d-9dac-454a-a363-1dc3c310ae8e",
       "slug": "hz-mevlana-yi-anma-etkinligi-1ddfd5",
       "title": "Hz.Mevlana'yı Anma Etkinliği",
@@ -2665,6 +2734,29 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/hzmevlanay-anma-etkinligi/1ddfd58d-9dac-454a-a363-1dc3c310ae8e",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "46e5664b-36b1-4d69-bd2e-6d832cb192e4",
+      "slug": "hz-mevlana-yi-anma-etkinligi-46e566",
+      "title": "Hz.Mevlana'yı Anma Etkinliği",
+      "category": "Diğer",
+      "organizer": "Etkinlik ve Organizasyon Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/46e5664b-48ddc4d1.webp",
+      "summary": [
+        "İzmir Büyükşehir Belediyemiz tarafından, insanlığa sevgi, hoşgörü ve birlik çağrısıyla ışık tutan büyük mutasavvıf Hz. Mevlânâ'yı anmak amacıyla \"Şeb-i Arûs İzmir\" etkinliği düzenlenecektir. Hz. Mevlânâ'nın \"Gönül birliği dil birliğinden üstündür.\" veciz sözü ışığında hazırlanan bu özel anma programında; geleneksel sanatlarımızdan tasavvuf musikisine, Kur'an-ı Kerim tilavetinden sema gösterisine uzanan zengin bir içerik İzmirli sanatseverlerle buluşacaktır. Tüm Vatandaşlarımızı bekliyoruz."
+      ],
+      "body": [],
+      "sessions": [
+        {
+          "start": "2026-12-13T18:00:00+03:00",
+          "end": "2026-12-13T21:30:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/hzmevlanay-anma-etkinligi/46e5664b-36b1-4d69-bd2e-6d832cb192e4",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
