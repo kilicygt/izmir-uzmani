@@ -1,15 +1,103 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T05:06:48.236Z",
+  "generatedAt": "2026-12-10T19:48:31.720Z",
   "weather": {
     "code": 61,
     "max": 14,
-    "min": 4,
-    "rain": 50,
-    "wind": 12
+    "min": 3,
+    "rain": 83,
+    "wind": 16
   },
-  "izbb": [],
+  "izbb": [
+    {
+      "title": "Başkan Tugay: En değerli varlığımız insan hayatı",
+      "date": "2026-12-10",
+      "summary": "İzmir Büyükşehir Belediyesi sanayi bölgelerindeki yapılanmasını güçlendirmeye devam ediyor. Menemen ilçesinde bulunan İzmir Serbest Bölgesi (İZBAŞ) ile yapılan protokol kapsamında hayata geçirilecek İZBAŞ İtfaiye Grup Binası’nın temeli atıldı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/baskan-tugay-en-degerli-varligimiz-insan-hayati/59994/156",
+      "id": 59994
+    },
+    {
+      "title": "“Her bir vatandaşımız hakkını helal edene kadar görevimiz bitmeyecek”",
+      "date": "2026-12-10",
+      "summary": "İzmir Büyükşehir Belediye Başkanı Dr. Cemil Tugay, Menemen programı kapsamında Menemen Belediyesi ve Cumhur İttifakı’nın ilçe başkanlıklarını ziyaret etti. Regaip Kandili nedeniyle dökülen lokmayı vatandaşlarla paylaşan Başkan Tugay, “Her bir İzmirliye hizmet etmek bizim için onurdur, şereftir.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/her-bir-vatandasimiz-hakkini-helal-edene-kadar-gorevimiz-bitmeyecek/59993/156",
+      "id": 59993
+    },
+    {
+      "title": "Başkan Tugay’dan ABD’ye İEF için özel davet",
+      "date": "2026-12-10",
+      "summary": "İzmir Büyükşehir Belediye Başkanı Dr. Cemil Tugay, Amerika Birleşik Devletleri’nin (ABD) Ankara Büyükelçiliği Başmüsteşarı Alyce Abdalla’yı ağırladı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/baskan-tugay-dan-abd-ye-ief-icin-ozel-davet/59992/156",
+      "id": 59992
+    },
+    {
+      "title": "TTI İzmir’de 2027 turizmi için yeni iş bağlantıları kuruldu",
+      "date": "2026-12-10",
+      "summary": "TTI İzmir, turizm sektörünün 2027 yılına yönelik iş ve pazarlama planlarına ev sahipliği yaptı.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/tti-izmir-de-2027-turizmi-icin-yeni-is-baglantilari-kuruldu/59991/156",
+      "id": 59991
+    },
+    {
+      "title": "İZBAN hattında iki yeni durak için çalışmalar sürüyor",
+      "date": "2026-12-10",
+      "summary": "İzmir Büyükşehir Belediyesi’nin İZBAN hattı üzerinde inşa ettiği Gürçeşme ve Katip Çelebi istasyonlarında çalışmalar sürüyor. İki istasyonun, 2027 yılının ilk yarısında hizmete açılması hedefleniyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izban-hattinda-iki-yeni-durak-icin-calismalar-suruyor/59990/156",
+      "id": 59990
+    },
+    {
+      "title": "İzmir’de afet tatbikatında hayvanların güvenliği de gözetildi",
+      "date": "2026-12-10",
+      "summary": "İzmir Büyükşehir Belediyesi, afetlere hazırlık çalışmaları kapsamında İzmir Doğal Yaşam Parkı’nda deprem, yangın, tahliye ve arama-kurtarma tatbikatı gerçekleştirdi.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/izmir-de-afet-tatbikatinda-hayvanlarin-guvenligi-de-gozetildi/59989/156",
+      "id": 59989
+    },
+    {
+      "title": "Bir ilmek bir umut sevgiyle büyüdü",
+      "date": "2026-12-10",
+      "summary": "İzmir Büyükşehir Belediyesi’nin “Bir İlmek, Bir Umut – Nesiller Arası Dayanışma Projesi” kapsamında huzurevi sakinlerinin ördüğü atkı, bere, eldiven ve yelekler ihtiyaç sahibi çocuklara ulaştırılıyor. Minikler ile büyükleri buluşturan proje, kuşaklar arasında sevgi ve dayanışma köprüsü kuruyor.",
+      "url": "https://www.izmir.bel.tr/tr/Haberler/bir-ilmek-bir-umut-sevgiyle-buyudu/59988/156",
+      "id": 59988
+    }
+  ],
   "eshot": [
+    {
+      "title": "32 No.lu hat geçici güzergah değişikliği",
+      "lines": [
+        "32"
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-12",
+      "isNew": true
+    },
+    {
+      "title": "Fevzipaşa ve gaziosman paşa kesişimi izsu çalışması",
+      "lines": [
+        "34",
+        "35",
+        "36",
+        "39",
+        "41",
+        "42",
+        "44",
+        "45",
+        "46",
+        "302",
+        "466",
+        "470",
+        "680",
+        "681",
+        "691",
+        "811",
+        "838",
+        "910",
+        "940",
+        "950",
+        "951"
+      ],
+      "start": "2026-12-10",
+      "end": "2026-12-14",
+      "isNew": true
+    },
     {
       "title": "İzmirgaz karakuyu (mustafa kemal atatürk cd.)",
       "lines": [
@@ -396,7 +484,7 @@
       "slug": "yeniden-sinematek-sergi-elhamra-100-yasinda-1926-2026-cc3939",
       "category": "Sergi",
       "start": "2026-12-10T17:30:00+03:00",
-      "venue": "Elhamra Sahnesi",
+      "venue": null,
       "image": "/images/etkinlikler/otomatik/cc39399d-2133e44a.webp",
       "free": true
     },
@@ -441,7 +529,7 @@
       "slug": "yeniden-sinematek-elhamra-sinemasi-100-yasinda-1926-2026-konser-1840ea",
       "category": "Konser",
       "start": "2026-12-10T19:30:00+03:00",
-      "venue": "Elhamra Sahnesi",
+      "venue": null,
       "image": "/images/etkinlikler/otomatik/1840ea3d-638a2e12.webp",
       "free": true
     },
