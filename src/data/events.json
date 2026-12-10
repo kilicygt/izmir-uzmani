@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T16:55:21.266Z",
+  "fetchedAt": "2026-12-10T18:26:08.491Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2388,7 +2388,7 @@
         {
           "start": "2026-12-10T17:30:00+03:00",
           "end": "2027-12-31T10:47:00+03:00",
-          "venue": "Elhamra Sahnesi"
+          "venue": null
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-sergi-elhamra-100-yasnda-1926-2026/cc39399d-ccac-4b22-b77c-ea1b19f346f2",
@@ -2554,7 +2554,7 @@
         {
           "start": "2026-12-10T19:30:00+03:00",
           "end": "2026-12-10T21:30:00+03:00",
-          "venue": "Elhamra Sahnesi"
+          "venue": null
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/yeniden-sinematek-elhamra-sinemas-100-yasnda-1926-2026-konser/1840ea3d-ac1c-466c-a694-facd21e75c73",
@@ -3000,6 +3000,34 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/hepimizin-oykusu-ayn/79b7f744-a6c5-4e0d-b06c-2e18095f99a6",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "1b83070d-a5c0-44dd-8628-6e3e59c53f9b",
+      "slug": "unaligned-karma-sergi-1b8307",
+      "title": "‘UNALIGNED’ Karma Sergi",
+      "category": "Sergi",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": null,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/1b83070d-e1e33524.webp",
+      "summary": [
+        "18 Aralık 2026",
+        "YER: Tarihi Bıçakçı Han Antrepo 1",
+        "SAAT: 16.00"
+      ],
+      "body": [
+        "“UNALIGNED” sergisi, altı sanatçının farklı düşünce biçimlerini, kişisel deneyimlerini ve sanatsal ifade dillerini bir araya getirmektedir. Ortak bir estetik ya da anlatı oluşturmak yerine, birbirinden farklı sanatsal yaklaşımların aynı mekânda yan yana var olma imkânını araştıran sergi; teknolojik gerçeklik algısından sürrealist imgelere, illüstrasyondan soyut dışavuruma ve doğanın biçimsel zenginliğine uzanan geniş bir üretim çeşitliliği sunmaktadır.",
+        "Sanatın tek bir biçime veya tanıma indirgenemeyeceği düşüncesinden hareket eden “UNALIGNED”, izleyiciyi alışılmış sınıflandırmaların ötesine bakmaya davet etmektedir. Farklılıkların bir arada var olabilme gücünü ön plana çıkaran sergi, sanatın çoğul yapısını ve özgür ifade olanaklarını görünür kılan bir buluşma niteliği taşımaktadır."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-18T16:00:00+03:00",
+          "end": "2026-12-31T17:00:00+03:00",
+          "venue": "Tarihi Bıçakçı Han Antrepo 1"
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/unaligned-karma-sergi/1b83070d-a5c0-44dd-8628-6e3e59c53f9b",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
