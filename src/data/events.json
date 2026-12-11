@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T18:26:08.491Z",
+  "fetchedAt": "2026-12-11T19:44:25.578Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2831,6 +2831,56 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "3212a903-e725-4af6-8ba6-23a2d84cc94a",
+      "slug": "izmir-tiyatro-gunleri-no-man-s-land-3212a9",
+      "title": "İzmir Tiyatro Günleri / No Man's Land",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/3212a903-620aefaf.webp",
+      "summary": [
+        "No Man's Land"
+      ],
+      "body": [
+        "Dostoyevski “Yeraltından Notlar” adlı eserinde şöyle der: “ … hepimiz daracık dünyalarımızda insanlardan kopuk yaşıyoruz, çünkü gerçek hayata öylesine yabancılaşmışız ki adını bile duymak istemeyiz. Peki neden bazen olmadık, aptalca arzular peşinde koştururuz? Sebebini biz bile bilmiyoruz. Üstelik bu olmadık isteklerimiz gerçekleştiğinde en çok zararı görecek olan da biziz. Deneyin isterseniz. İçimizden birinin bağlarını çözüp esaretini kaldırınız. Emin olun o yine esaret altına girmek isteyecektir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-14T20:00:00+03:00",
+          "end": "2026-12-14T21:00:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-no-mans-land/3212a903-e725-4af6-8ba6-23a2d84cc94a",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "c5a0c4ac-cd93-415f-9117-49456bda1364",
+      "slug": "izmir-tiyatro-gunleri-lena-leyla-ve-digerleri-c5a0c4",
+      "title": "İzmir Tiyatro Günleri / Lena, Leyla ve Diğerleri",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/c5a0c4ac-4423caa3.webp",
+      "summary": [
+        "Lena, Leyla ve Diğerleri"
+      ],
+      "body": [
+        "Ukraynalı Lena, ülkesine çalışmak için Mustafaya aşık olur ve ondan hamile kalır. Büyük bir aşkla Mustafa ile evlenir ve Türkiye'ye Mustafa'nın ailesi ile yaşayacağı eve gelin olarak gelir. bambaşka bir kültürün içinde kendisini bulan Lena'nın adı Leyla olur ancak içine bastırdığı Lena onu hiç rahat bırakmaz."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-15T20:00:00+03:00",
+          "end": "2026-12-15T21:10:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-lena-leyla-ve-digerleri/c5a0c4ac-cd93-415f-9117-49456bda1364",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "4cef9728-98b0-4b56-98d7-f7cc654e7cb2",
       "slug": "yedi-iklim-yedi-dans-izbb-turk-muzigi-korosu-4cef97",
       "title": "Yedi İklim Yedi Dans İzBB Türk Müziği Korosu",
@@ -3061,6 +3111,79 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "2bc97c52-bf96-4301-9191-00886815be15",
+      "slug": "izmir-tiyatro-gunleri-dersaadet-yokusu-2bc97c",
+      "title": "İzmir Tiyatro Günleri/Dersaadet Yokuşu",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 2,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/2bc97c52-58063031.webp",
+      "summary": [
+        "Dersaadet Yokuşu"
+      ],
+      "body": [
+        "Şarkılı, kantolu, yürek yakan bir geceye hazır mısınız? Geleneksel tiyatronun büyüsü, canlı performansın coşkusuyla buluşuyor! Bir gece, gösteri bittiğinde… Rozali, Verjin ve Anika tiyatrodan ayrılmaz. Ancak o gece, yalnızca bir tiyatronun değil, üç kadının kaderinin de dönüm noktası."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-18T20:00:00+03:00",
+          "end": "2026-12-18T21:10:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleridersaadet-yokusu/2bc97c52-bf96-4301-9191-00886815be15",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "59e28e34-d83d-40ef-b526-9d1b162ff878",
+      "slug": "izmir-tiyatro-gunleri-uc-maymun-59e28e",
+      "title": "İzmir Tiyatro Günleri / Üç Maymun",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 8,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/59e28e34-51f57559.webp",
+      "summary": [],
+      "body": [
+        "\"ÜÇ MAYMUN- FORUM TİYATRO Oyun iki kısımdan oluşur. İlk kısımda müzik eşliğinde, bedensel formlarla çoğunlukla sözsüz bir performans sergilenir. Oyuncular, seyircilerin arasından sırayla çıkarak müzik eşliğinde sahneye girer. Performans, kadın sorunsalını temsil eder ve bir sonraki oyuna konu olacak hikayeyi yansıtır. İkinci kısım “Son Baskı” adlı bir haber ajansında geçmekte olup, işlenen bir kadın cinayeti haberini tepeden gelen bir emirle kaldırılması sürecini anlatır. Tüm ajans, haberi yapan doğruların peşinde, ilkeli kadın gazeteciye haberi değiştirmesi için baskı yapar. Kadın gazeteci çaresizdir. Oyun biter, joker devreye girip seyirciyle konuşur, küçük ısınma etkinlikleri yaptırır. Oyundaki ezen ezilen ilişkisine dikkat çeker. Seyirciye ezilenin yerinde olsalar neyi değiştirdiklerinde süreci de değiştirebileceklerini sorar. Bunun için oyunun tekrar oynanacağını, seyircinin değiştirmek istedikleri kısımda “dur” diyerek oyuna müdahale edebileceklerini söyler. Bu aşamadan sonraki kısımda oyun tekrardan oynanır, müdahale gelince seyirci oyuncu girmek istediği roldeki kişiyle el sıkışarak rolü alır. Seyirci oyuncunun müdahalesine göre diğer oyuncuların repliklerinde de doğaçlama değişiklikler olur. Joker bir süre sonra oyunu durdurur, seyirci oyuncu aldığı rolü yine el sıkışarak gerçek oyuncuya verir. Joker bir şeyleri değiştirip değiştiremediğini sorar. Kısa bir diyalog sonunda seyirci yerine geçer. Oyun devam eder. Yeni müdahaleler geldikçe süreç aynı şekilde işler. \""
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-19T20:00:00+03:00",
+          "end": "2026-12-19T21:30:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-uc-maymun/59e28e34-d83d-40ef-b526-9d1b162ff878",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "bd693c86-65dc-47d5-9272-58f644d3e456",
+      "slug": "izmir-tiyatro-gunleri-ask-kadinlar-ve-oteki-seyler-bd693c",
+      "title": "İzmir Tiyatro Günleri / Aşk, Kadınlar ve Öteki Şeyler",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 2,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/bd693c86-9b755d8f.webp",
+      "summary": [
+        "Aşk, Kadınlar ve Öteki Şeyler"
+      ],
+      "body": [
+        "\"Hakkında çok şey söylenmiş iki kelime; aşk ve kadın. Gücün kırılganlığa, kırılganlığın güce dönüşümü.. “Aşk, Kadınlar ve Öteki Şeyler” olgunlaştıkça ve bilgeliğine ulaştıkça, yeniden sınırlarını çizen her kadının, hem kazanma hem kaybetme hikayesi biraz da. Bazen azaldığı yerden çoğalır insan. Vazgeçtiği şeyler, yeni nefesine alandır, arındıkça kendine yaklaşır. Aşkın onu yanlış beslediği yerlerde ise azalır, ışığı söner, kendine uzaklaşır. Yeniden doğmak için ihtiyacı olan güç biraz kendinde, biraz da onu çevreleyen insanlardadır. Eser, kadın hikayeleri üstünden insanlara ve ilişkilere bir bakış sunar. Kadının ilişkilendiği pek çok şeyin; cinsiyet kavramı, beden, aşk ilişkileri, dostluk, cesaret, erkeğin desteğini alabilmek, haz ve duygular gibi temaların, farklı koreografilerle anlatıldığı bir şeffaflık hikayesini seyre davetlisiniz. \""
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-20T20:00:00+03:00",
+          "end": "2026-12-20T20:50:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-ask-kadnlar-ve-oteki-seyler/bd693c86-65dc-47d5-9272-58f644d3e456",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "c9cfebe8-d001-4f41-ad2f-7b94b99a151e",
       "slug": "aziz-vukolos-ta-akustik-gunler-c9cfeb",
       "title": "Aziz Vukolos'ta Akustik Günler",
@@ -3087,6 +3210,61 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aziz-vukolosta-akustik-gunler/c9cfebe8-d001-4f41-ad2f-7b94b99a151e",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "bbeb24f6-ff41-426c-9f49-fca54195074a",
+      "slug": "izmir-tiyatro-gunleri-heykele-fisildayan-kadin-camille-claudel-bbeb24",
+      "title": "İzmir Tiyatro Günleri / HEYKELE FISILDAYAN KADIN 'Camille Claudel'",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/bbeb24f6-8cb630f6.webp",
+      "summary": [
+        "HEYKELE FISILDAYAN KADIN 'Camille Claudel'"
+      ],
+      "body": [
+        "‘Camille Claudel’ (1880’ler & 1915)",
+        "​",
+        "Ellerinde çamur, kalbinde devrim. Aşkı ve ihaneti taşa fısıldayan bir kadın.. Tarihin tozunda kaybolmuş bir dehanın çamura kazınan haykırışı...",
+        "O Bir Kadın.. Bir Heykeltraş.. Çağının büyük sanatçılarından. Dönemin ünlü heykeltraşı Auguste Rodin'in öğrencisi ve sevgilisi olmuş, sonra...",
+        "Tutku, aşk ve ihanetle örülü çarpıcı bir yaşam öyküsü...",
+        "Bu metin, Camille Claudel’in yaşamına yaslanan ama onu belgesel değil, sahne diliyle anlatan bir kurmaca yapı üzerine kurulmuştur. ‘Camille’ın Sesini’ metnin satır aralarında duyurmaya çalışacağız."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-21T20:00:00+03:00",
+          "end": "2026-12-21T21:10:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-heykele-fisildayan-kadin-camille-claudel/bbeb24f6-ff41-426c-9f49-fca54195074a",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "6d94a3f4-7a18-4b42-9887-80c0a176a83b",
+      "slug": "izmir-tiyatro-gunleri-kacis-6d94a3",
+      "title": "İzmir Tiyatro Günleri / Kaçış",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/6d94a3f4-353a6a4b.webp",
+      "summary": [
+        "Kaçış"
+      ],
+      "body": [
+        "Jeanne huzur evinde yaşıyor.Tam nerede ve kaç yaşında çok iyi hatırlamıyor. Bedeni artık ona her zaman itaat etmiyor ve sözleri başkaları tarafından artık pek anlaşılmıyor. Ama bir şey biliyor: hep özgür oldu ve hiç kimse onu kilitli tutamaz. Bir kukla ve bir oyuncu. Yaşlı kadın ve geçmişten genç kadın. Ancak her şeyden önce, her şey ellerinden kayarken, ne pahasına olursa olsun hayatını sonuna kadar kendisi yönetmek isteyen bir insanın inatçılığının hikayesi."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-21T20:00:00+03:00",
+          "end": "2026-12-21T20:40:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-kacs/6d94a3f4-7a18-4b42-9887-80c0a176a83b",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
@@ -3118,6 +3296,58 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/aziz-vukolosta-akustik-turk-muzigi-konserleri/c82eddba-c8db-45f7-91f5-cb64ce2aa2d1",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "e370d7d3-8cea-4307-894b-8948b0031518",
+      "slug": "izmir-tiyatro-gunleri-jeanne-d-arc-in-oteki-olumu-e370d7",
+      "title": "İzmir Tiyatro Günleri / Jeanne d'Arc'ın Öteki Ölümü",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 8,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/e370d7d3-a84fdd82.webp",
+      "summary": [
+        "Jeanne d'Arc'ın Öteki Ölümü"
+      ],
+      "body": [
+        "Tarih Jeanne d’Arc’ı yakarak susturdu, ama onun öyküsü burada bitmiyor. “Jeanne d’Arc’ın Öteki Ölümü”, kahramanlık, delilik ve inanç kavramlarını absürt bir ışıkla sorgulayan bir kara komedi. Jeanne bu kez tarihin değil, kendi öyküsünün sahnesinde: “Yanmazsam Jeanne d’Arc olamayacak mıyım?” diye sorarken, hem kendini hem de dünyayı sınıyor. Aslında her şey planmıştı, ya da öyle sanılıyordu; ama hayat, planları eğip büken, düzen arayışlarını sürekli şaşırtan bir oyun oynuyor.",
+        "Sahnedeki herkes kendi düzenini kurmaya çalışıyor; askerler, yargıçlar, kalabalık… Herkes bir noktaya tutunuyor ama mutlak düzen, yaşadığımız evrende hiçbir zaman gerçekleşmiyor. Oyun boyunca planlar bozuluyor, inançlar sorgulanıyor, trajediler kahkahayla karışıyor; çünkü gerçek, her zaman biraz absürt, biraz çarpık ve kaçınılmaz olarak düzensiz. Jeanne, yanarken de, plan yaparken de bu kaotik düzlemde hem gülüyor hem yanıyor. Her replik, her sahne, düzen arayışının boşluğunu ve insanın kendi doğasıyla yüzleşmesini çarpıcı bir şekilde ortaya koyuyor.",
+        "“Jeanne d’Arc’ın Öteki Ölümü”, yanmayı ve güldürmeyi bir araya getiren, absürtlüğüyle düşündüren bir kara komedi; hem tarihsel efsanenin hem de modern dünyanın düzensizliklerine ayna tutan bir oyun."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-22T20:00:00+03:00",
+          "end": "2026-12-22T21:15:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-jeanne-darcn-oteki-olumu/e370d7d3-8cea-4307-894b-8948b0031518",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "2afcb2bc-19e5-452b-8cbe-8671c5b76bf5",
+      "slug": "izmir-tiyatro-gunleri-444-2afcb2",
+      "title": "İzmir Tiyatro Günleri / 444",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/2afcb2bc-ea0c971c.webp",
+      "summary": [
+        "444"
+      ],
+      "body": [
+        "Biri uzun zamandır çalışan, diğeri ise işe yeni başlamış ayrı dünyalardan iki çağrı merkezi çalışanı, bir şirketin hatırlatma merkezi, şikayet bölümü gece vardiyasında karşılaşır."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-23T20:00:00+03:00",
+          "end": "2026-12-23T21:10:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-444/2afcb2bc-19e5-452b-8cbe-8671c5b76bf5",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
@@ -3198,6 +3428,31 @@
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
+      "id": "0b48625c-445f-4849-b1a0-83bbcdb94b37",
+      "slug": "izmir-tiyatro-gunleri-yonetmenin-secimi-duello-insan-vs-yapay-zeka-0b4862",
+      "title": "İzmir Tiyatro Günleri / Yönetmenin Seçimi: DÜELLO İnsan vs. Yapay Zeka",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/0b48625c-813af7e7.webp",
+      "summary": [
+        "Yönetmenin Seçimi: DÜELLO İnsan vs. Yapay Zeka"
+      ],
+      "body": [
+        "Doğaçhane'nin uzun biçim doğaçlama oyunu “Yönetmenin Seçimi: DÜELLO”da insan yönetmen Başak Fındıkçıoğlu ile yapay zekâ yönetmen Deniz karşılaşır. Seyircilerin önerdiği film türü ve adlarından iki ayrı hikâye doğar. Oyuncular sahneleri senaryosuz canlandırırken Deniz, seyircilerin aktardığı sahne özetlerine göre yeni kararlar verir. Gösterinin sonunda kazananı seyirci seçer. Her temsil, insan yaratıcılığı ile yapay zekânın olanaklarını sahnede yeniden sınar."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-24T20:00:00+03:00",
+          "end": "2026-12-24T21:40:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-yonetmenin-secimi-duello-insan-vs-yapay-zeka/0b48625c-445f-4849-b1a0-83bbcdb94b37",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
       "id": "b1029612-b9f5-48eb-86e8-0288fc62934b",
       "slug": "izmir-oda-orkestrasi-yeni-yil-konseri-b10296",
       "title": "İzmir Oda Orkestrası Yeni Yıl Konseri",
@@ -3223,6 +3478,81 @@
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-oda-orkestras-yeni-yl-konseri/b1029612-b9f5-48eb-86e8-0288fc62934b",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "6a3d028a-d5d1-4219-b6c9-913e858ca030",
+      "slug": "izmir-tiyatro-gunleri-fosforlu-mavra-6a3d02",
+      "title": "İzmir Tiyatro Günleri/Fosforlu Mavra",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/6a3d028a-82881e6e.webp",
+      "summary": [
+        "Fosforlu Mavra"
+      ],
+      "body": [
+        "Bir zamanlar şarkıların, aşkların ve yarım kalmış hayatların mekânı olan Fosforlu Mavra, kentin dönüşümüne yenik düşerek yıkılmıştır. Geride kalan harabe, artık şarkıcı Yazgı’nın çatısız evidir. Yazgı, geçmişinin izleriyle dolu bu yıkıntıdan ne gidebilmekte ne de orada gerçekten kalabilmektedir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-26T20:00:00+03:00",
+          "end": "2026-12-26T21:10:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunlerifosforlu-mavra/6a3d028a-d5d1-4219-b6c9-913e858ca030",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "e3ccba54-a3ee-442d-9d44-e3639f973061",
+      "slug": "izmir-tiyatro-gunleri-sairin-kayigi-e3ccba",
+      "title": "İzmir Tiyatro Günleri / Şairin Kayığı",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/e3ccba54-4af3cfa8.webp",
+      "summary": [
+        "Şairin Kayığı"
+      ],
+      "body": [
+        "Oyun, kendisini \"sıradan bir kayıkçı değil, şairlerin yol arkadaşı\" olarak tanımlayan bir anlatıcının gözünden aktarılır. Bu kayık, bilinen anlamda karşı kıyıya yolcu taşımaz; zamandan ve mekandan azade bir biçimde Türk şiirinin dev isimlerini (Can Yücel, Edip Cansever, İlhan Berk, İsmet Özel, Tomris Uyar, Ece Ayhan, Nilgün Marmara, Ülkü Tamer ve Sezai Karakoç) aynı masada buluşturur. Yolcuların bavulları yoktur, yarım kalmış mısraları ve ceplerinde taşıdıkları çocuklukları vardır. Oyun boyunca bu şairler; şiirin ne olduğunu, hayatı, ölümü, babaları, yalnızlığı ve memleketi kendi benzersiz üsluplarıyla tartışırlar. Sonunda anlatıcı, aslında bir kayıkçı değil, hafızayı tamir eden bu insanların \"dinleyicisi\" olduğunu fark eder ve masadaki boş sandalyeyi seyirciye (okura) devrederek oyunu bitirir."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-26T20:00:00+03:00",
+          "end": "2026-12-26T21:00:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunleri-sairin-kayg/e3ccba54-a3ee-442d-9d44-e3639f973061",
+      "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
+    },
+    {
+      "id": "d657367c-10a0-4add-8722-b254340dfe53",
+      "slug": "izmir-tiyatro-gunleri-faldaki-cinayet-d65736",
+      "title": "İzmir Tiyatro Günleri/Faldaki Cinayet",
+      "category": "Tiyatro",
+      "organizer": "Kültür ve Sanat Şube Müdürlüğü",
+      "ageLimit": 7,
+      "admission": null,
+      "image": "/images/etkinlikler/otomatik/d657367c-ebb43ef0.webp",
+      "summary": [
+        "Faldaki Cinayet"
+      ],
+      "body": [
+        "Oscar Wilde'ın \"Lord Arthur Savile'in Suçu\" isimli öyküsünden uyarlanan oyun; fallara takıntı boyutunda inanan muhasebeci Reha'nın hayatının, baktırdığı el falı sonrasındaki değişimini konu alır. Falında birini öldüreceğini öğrenen Reha, cinayet işlemenin, ahlaki değerler ve kendi sarsılmaz inancı arasında kalarak buhranlar yaşamaya başlar. Kaderine olan bağlılığı Reha'yı, gerçeklikle olan bağından koparmış; onu bilinçaltının parmaklıkları arasındaki balonlara hapsetmiştir. Öldürmekle, öldürmemek denkleminde kalan muhasebeci Reha için artık hesaplar şaşmıştır..."
+      ],
+      "sessions": [
+        {
+          "start": "2026-12-27T20:00:00+03:00",
+          "end": "2026-12-27T21:10:00+03:00",
+          "venue": null
+        }
+      ],
+      "sourceUrl": "https://kultursanat.izmir.bel.tr/event/izmir-tiyatro-gunlerifaldaki-cinayet/d657367c-10a0-4add-8722-b254340dfe53",
       "sourceName": "İzmir Büyükşehir Belediyesi Kültürsanat"
     },
     {
