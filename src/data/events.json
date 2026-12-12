@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T19:44:25.578Z",
+  "fetchedAt": "2026-12-12T18:25:46.235Z",
   "source": "https://kultursanat.izmir.bel.tr",
   "events": [
     {
@@ -2638,7 +2638,7 @@
         {
           "start": "2026-12-12T20:00:00+03:00",
           "end": "2026-12-12T22:00:00+03:00",
-          "venue": "İzBBŞT İsmet İnönü Sahnesi"
+          "venue": null
         }
       ],
       "sourceUrl": "https://kultursanat.izmir.bel.tr/event/bir-sehnaz-oyun-ordu-buyuksehir-belediyesi-karadeniz-tiyatrosu/7f67784a-771f-42d2-9fa9-6bb301396d8d",
