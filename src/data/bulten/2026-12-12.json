@@ -1,12 +1,12 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T07:08:10.443Z",
+  "generatedAt": "2026-12-12T19:45:27.448Z",
   "weather": {
     "code": 80,
-    "max": 15,
+    "max": 17,
     "min": 11,
-    "rain": 93,
-    "wind": 20
+    "rain": 88,
+    "wind": 23
   },
   "izbb": [
     {
@@ -519,7 +519,7 @@
       "slug": "bir-sehnaz-oyun-ordu-buyuksehir-belediyesi-karadeniz-tiyatrosu-7f6778",
       "category": "Tiyatro",
       "start": "2026-12-12T20:00:00+03:00",
-      "venue": "İzBBŞT İsmet İnönü Sahnesi",
+      "venue": null,
       "image": "/images/etkinlikler/otomatik/7f67784a-8d08283e.webp",
       "free": false
     }
